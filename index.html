@@ -10,7 +10,7 @@
 <script>
 // EDIT GUEST REVIEWS HERE. Copy one entry, then change the author, publication
 // date (YYYY-MM-DD), actual rating, source, review link and excerpt.
-// Greek (el) is optional. The four newest saved five-star reviews appear automatically.
+// Greek (el) and Chinese (zh) are optional. The four newest saved five-star reviews appear automatically.
 // Google ratings checked via https://wanderlog.com/place/details/2711808/courser-chinese-restaurant-tsilivi-zakynthos
 // Tripadvisor ratings checked via https://www.tripadvisor.ie/Restaurant_Review-g775851-d7249867-Reviews-Courser_Chinese_Restaurant-Tsilivi_Planos_Zakynthos_Ionian_Islands.html
 const guestReviews = [
@@ -18,25 +18,29 @@ const guestReviews = [
     author: "Cockneymick", date: "2026-05-29", rating: 5, source: "Tripadvisor",
     url: "https://www.tripadvisor.co.uk/ShowUserReviews-g775851-d7249867-r1062174123-Courser_Chinese_Restaurant-Tsilivi_Planos_Zakynthos_Ionian_Islands.html",
     en: "The owners are so friendly and welcoming and nothing is too much trouble.",
-    el: "Οι ιδιοκτήτες είναι τόσο φιλικοί και φιλόξενοι και κάνουν τα πάντα για να σε εξυπηρετήσουν."
+    el: "Οι ιδιοκτήτες είναι τόσο φιλικοί και φιλόξενοι και κάνουν τα πάντα για να σε εξυπηρετήσουν.",
+    zh: "老板一家非常友善热情，总是尽力满足客人的各种需求。"
   },
   {
     author: "ranze z", date: "2026-05-29", rating: 5, source: "Tripadvisor",
     url: "https://www.tripadvisor.co.uk/ShowUserReviews-g775851-d7249867-r1062158855-Courser_Chinese_Restaurant-Tsilivi_Planos_Zakynthos_Ionian_Islands.html",
     en: "Among them, the spiciest crab they served was my absolute favorite.",
-    el: "Από όλα όσα δοκίμασα, το πιο καυτερό καβούρι που σέρβιραν ήταν το απόλυτο αγαπημένο μου."
+    el: "Από όλα όσα δοκίμασα, το πιο καυτερό καβούρι που σέρβιραν ήταν το απόλυτο αγαπημένο μου.",
+    zh: "在所有菜品里，他们做的香辣蟹绝对是我的最爱。"
   },
   {
     author: "Winnie B", date: "2025-09-05", rating: 5, source: "Google",
     url: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT2xrd09FWlBkRzEzU0RoSVJEQjNOR1pHYjNwb01XYxAB!2m1!1s0x136746441988457d:0x321cd3c0cc5096c5!3m1!1s2",
     en: "As a Chinese myself, I was impressed by how authentic the food tasted.",
-    el: "Ως Κινέζα, εντυπωσιάστηκα από το πόσο αυθεντικές ήταν οι γεύσεις."
+    el: "Ως Κινέζα, εντυπωσιάστηκα από το πόσο αυθεντικές ήταν οι γεύσεις.",
+    zh: "身为中国人，这里的菜味道如此地道，让我十分惊喜。"
   },
   {
     author: "Taru M", date: "2025-08-07", rating: 5, source: "Google",
     url: "https://www.google.com/maps/reviews/data=!4m8!14m7!1m6!2m5!1sCi9DQUlRQUNvZENodHljRjlvT200MGEwVnRlamxMTW5Ca2QwcEJkRVE0V1ZGdlFYYxAB!2m1!1s0x136746441988457d:0x321cd3c0cc5096c5!3m1!1s2",
     en: "My husband loves their Singapore noodles … Also the dumplings are lovely!",
-    el: "Ο άντρας μου λατρεύει τα νουντλς Σιγκαπούρης … Επίσης, τα ντάμπλινγκς είναι υπέροχα!"
+    el: "Ο άντρας μου λατρεύει τα νουντλς Σιγκαπούρης … Επίσης, τα ντάμπλινγκς είναι υπέροχα!",
+    zh: "我丈夫超爱这里的星洲炒米粉……饺子也非常好吃！"
   },
 ];
 
@@ -46,226 +50,236 @@ const storyPhotos = [
   {
     src: "images/story-1996.jpg",
     alt: ["Owner and chef Ruan wearing his white chef’s hat and jacket in the kitchen in 1996",
-          "Ο ιδιοκτήτης και σεφ Ruan με τη λευκή στολή και τον σκούφο του στην κουζίνα το 1996"],
+          "Ο ιδιοκτήτης και σεφ Ruan με τη λευκή στολή και τον σκούφο του στην κουζίνα το 1996",
+          "1996年老板兼主厨阮先生身着白色厨师服和厨师帽在厨房留影"],
     caption: ["1996 · Owner and chef Ruan in the kitchen",
-              "1996 · Ο ιδιοκτήτης και σεφ Ruan στην κουζίνα"]
+              "1996 · Ο ιδιοκτήτης και σεφ Ruan στην κουζίνα",
+              "1996年 · 老板兼主厨阮先生在厨房"]
   },
   {
     src: "images/story-2001.jpg",
     alt: ["Our family outside Courser Chinese Restaurant in Argasi beneath the glowing sign and red lanterns in May 2001",
-          "Η οικογένειά μας έξω από το Courser Chinese Restaurant στο Αργάσι κάτω από τη φωτεινή επιγραφή και τα κόκκινα φαναράκια τον Μάιο του 2001"],
+          "Η οικογένειά μας έξω από το Courser Chinese Restaurant στο Αργάσι κάτω από τη φωτεινή επιγραφή και τα κόκκινα φαναράκια τον Μάιο του 2001",
+          "2001年5月我们一家在阿尔加西 Courser 中餐厅霓虹招牌与红灯笼下合影"],
     caption: ["May 2001 · Our family outside Courser in Argasi",
-              "Μάιος 2001 · Η οικογένειά μας έξω από το Courser στο Αργάσι"]
+              "Μάιος 2001 · Η οικογένειά μας έξω από το Courser στο Αργάσι",
+              "2001年5月 · 我们一家在阿尔加西的瑞麟阁门前"]
   },
   {
     src: "images/story-2002.jpg",
     alt: ["Courser Chinese Restaurant terrace lit up at night in July 2002",
-          "Η φωτισμένη βεράντα του Courser Chinese Restaurant το βράδυ τον Ιούλιο του 2002"],
+          "Η φωτισμένη βεράντα του Courser Chinese Restaurant το βράδυ τον Ιούλιο του 2002",
+          "2002年7月夜晚灯火温暖的蒂锡利维 Courser 中餐厅露台"],
     caption: ["July 2002 · Our terrace in Tsilivi",
-              "Ιούλιος 2002 · Η βεράντα μας στο Τσιλιβί"]
+              "Ιούλιος 2002 · Η βεράντα μας στο Τσιλιβί",
+              "2002年7月 · 我们在蒂锡利维的露台"]
   },
   {
     src: "images/story-2016.jpg",
     alt: ["Photos on our restaurant wall featuring cast members of Descendants of the Sun, Navagio Beach and guests dining at Courser",
-          "Φωτογραφίες στον τοίχο του εστιατορίου μας με μέλη του καστ της σειράς Descendants of the Sun, το Ναυάγιο και επισκέπτες στο Courser"],
+          "Φωτογραφίες στον τοίχο του εστιατορίου μας με μέλη του καστ της σειράς Descendants of the Sun, το Ναυάγιο και επισκέπτες στο Courser",
+          "餐厅照片墙上记录着《太阳的后裔》剧组成员、沉船湾与宾客们的珍贵瞬间"],
     caption: ["May 2016 · Memories on our wall, including the Descendants of the Sun cast",
-              "Μάιος 2016 · Αναμνήσεις από τον τοίχο μας, με το καστ του «Descendants of the Sun»"]
+              "Μάιος 2016 · Αναμνήσεις από τον τοίχο μας, με το καστ του «Descendants of the Sun»",
+              "2016年5月 · 餐厅照片墙记忆与《太阳的后裔》剧组成员来访"]
   },
   {
     src: "images/story-2024.jpg",
     alt: ["Courser Chinese Restaurant bustling with guests under glowing red lanterns in 2024",
-          "Το Courser Chinese Restaurant γεμάτο επισκέπτες κάτω από τα κόκκινα φαναράκια το 2024"],
+          "Το Courser Chinese Restaurant γεμάτο επισκέπτες κάτω από τα κόκκινα φαναράκια το 2024",
+          "2024年红灯笼下高朋满座的蒂锡利维瑞麟阁中餐厅"],
     caption: ["2024 · A lively evening on our Tsilivi terrace",
-              "2024 · Ένα ζωντανό βράδυ στη βεράντα μας στο Τσιλιβί"]
+              "2024 · Ένα ζωντανό βράδυ στη βεράντα μας στο Τσιλιβί",
+              "2024年 · 蒂锡利维露台热闹温暖的夜晚"]
   },
 ];
 
-// The printed menu uses numbers, letters and unnumbered items. Each text pair is [English, Greek].
+// The printed menu uses numbers, letters and unnumbered items. Each text tuple is [English, Greek, Chinese].
 // Tags: s = spicy, v = vegetarian, vg = vegan, gf = gluten-free. Add only confirmed labels.
-const dimSum = "dim sum dimsum ντιμ σαμ";
+const dimSum = "dim sum dimsum ντιμ σαμ 点心 點心";
 const dishes = [
   // Starters
-  {group:"starters", code:"10", name:["Steamed Prawn “Xagao” Dumplings","Ντάμπλινγκς «Χάγκαο» με γαρίδες"], tags:[], description:["Delicate steamed dumplings filled with prawns.","Ντάμπλινγκς στον ατμό με γέμιση γαρίδας."]},
-  {group:"starters", code:"11", name:["Vegetarian Spring Rolls","Ανοιξιάτικα ρολά λαχανικών"], tags:["v"], description:["Crisp rolls with a vegetable filling.","Τραγανά ρολά με γέμιση λαχανικών."]},
-  {group:"starters", code:"12", name:["Deep-Fried Sesame Chicken","Τηγανητό κοτόπουλο με σουσάμι"], tags:[], description:["Golden chicken bites coated in sesame seeds.","Τραγανές μπουκιές κοτόπουλου με σουσάμι."]},
-  {group:"starters", code:"13", name:["Deep-Fried Won-Tons","Τηγανητά γουόν τον"], tags:[], description:["Filled wontons fried until crisp.","Γεμιστά γουόν τον με τραγανό φύλλο."]},
-  {group:"starters", code:"14", name:["Fried or Steamed Meat Dumplings","Ντάμπλινγκς με κρέας"], tags:[], description:["Choose fried or steamed dumplings.","Επιλέξτε τηγανητά ή στον ατμό."]},
-  {group:"starters", code:"15", name:["Shrimp Toast","Τοστ με γαρίδες"], tags:[], description:["Crisp toast topped with shrimp.","Τραγανό ψωμί με γαρίδες."]},
-  {group:"starters", code:"16", name:["Salt and Pepper Pork Ribs","Χοιρινά παϊδάκια με αλάτι και πιπέρι"], tags:["s"], description:["Pork ribs tossed with salt and pepper.","Χοιρινά παϊδάκια με πικάντικο πιπέρι."]},
-  {group:"starters", code:"17", name:["Prawn Crackers","Τσιπς γαρίδας"], tags:[], description:["Light, crunchy prawn crisps.","Αφράτα και τραγανά τσιπς γαρίδας."]},
-  {group:"starters", code:"18", name:["Fried Chicken Wings","Τηγανητές φτερούγες κοτόπουλου"], tags:["s"], description:["Crisp fried wings with a spicy finish.","Τραγανές φτερούγες με πικάντικη γεύση."]},
-  {group:"starters", code:"19", name:["Chicken Satay","Σατέ κοτόπουλου"], tags:["s"], description:["Chicken and vegetables in spicy satay sauce.","Κοτόπουλο και λαχανικά με πικάντικη σάλτσα σατέ."]},
-  {group:"starters", code:"20", name:["Deep-Fried King Prawns","Τηγανητές μεγάλες γαρίδες"], tags:[], description:["King prawns fried until golden.","Μεγάλες γαρίδες τηγανισμένες μέχρι να ροδίσουν."]},
-  {group:"starters", code:"21", name:["Assortment Dish for Two Persons","Συνδυασμός πιάτων για δύο άτομα"], tags:[], description:["A · 11, 12, 13, 14, 16, 18\nB · 11, 13, 15, 16, 19, 20","Α · 11, 12, 13, 14, 16, 18\nΒ · 11, 13, 15, 16, 19, 20"]},
+  {group:"starters", code:"10", name:["Steamed Prawn “Xagao” Dumplings","Ντάμπλινγκς «Χάγκαο» με γαρίδες","晶莹虾饺"], tags:[], description:["Delicate steamed dumplings filled with prawns.","Ντάμπλινγκς στον ατμό με γέμιση γαρίδας.","皮薄鲜嫩的广式鲜虾蒸饺。"]},
+  {group:"starters", code:"11", name:["Vegetarian Spring Rolls","Ανοιξιάτικα ρολά λαχανικών","素春卷"], tags:["v"], description:["Crisp rolls with a vegetable filling.","Τραγανά ρολά με γέμιση λαχανικών.","金黄酥脆的蔬菜馅春卷。"]},
+  {group:"starters", code:"12", name:["Deep-Fried Sesame Chicken","Τηγανητό κοτόπουλο με σουσάμι","芝麻炸鸡"], tags:[], description:["Golden chicken bites coated in sesame seeds.","Τραγανές μπουκιές κοτόπουλου με σουσάμι.","裹满白芝麻炸至金黄香脆的鸡块。"]},
+  {group:"starters", code:"13", name:["Deep-Fried Won-Tons","Τηγανητά γουόν τον","酥炸云吞"], tags:[], description:["Filled wontons fried until crisp.","Γεμιστά γουόν τον με τραγανό φύλλο.","外皮金黄香脆的炸云吞。"]},
+  {group:"starters", code:"14", name:["Fried or Steamed Meat Dumplings","Ντάμπλινγκς με κρέας","煎饺 / 蒸饺"], tags:[], description:["Choose fried or steamed dumplings.","Επιλέξτε τηγανητά ή στον ατμό.","鲜肉饺子，可选香煎或清蒸。"]},
+  {group:"starters", code:"15", name:["Shrimp Toast","Τοστ με γαρίδες","鲜虾多士"], tags:[], description:["Crisp toast topped with shrimp.","Τραγανό ψωμί με γαρίδες.","涂抹鲜虾泥炸至酥脆的吐司。"]},
+  {group:"starters", code:"16", name:["Salt and Pepper Pork Ribs","Χοιρινά παϊδάκια με αλάτι και πιπέρι","椒盐排骨"], tags:["s"], description:["Pork ribs tossed with salt and pepper.","Χοιρινά παϊδάκια με πικάντικο πιπέρι.","香酥排骨配辛香椒盐调味。"]},
+  {group:"starters", code:"17", name:["Prawn Crackers","Τσιπς γαρίδας","龙虾片"], tags:[], description:["Light, crunchy prawn crisps.","Αφράτα και τραγανά τσιπς γαρίδας.","轻盈香脆的经典虾片。"]},
+  {group:"starters", code:"18", name:["Fried Chicken Wings","Τηγανητές φτερούγες κοτόπουλου","香辣炸鸡翅"], tags:["s"], description:["Crisp fried wings with a spicy finish.","Τραγανές φτερούγες με πικάντικη γεύση.","外酥里嫩、带有微辣风味的炸鸡翅。"]},
+  {group:"starters", code:"19", name:["Chicken Satay","Σατέ κοτόπουλου","沙嗲鸡肉"], tags:["s"], description:["Chicken and vegetables in spicy satay sauce.","Κοτόπουλο και λαχανικά με πικάντικη σάλτσα σατέ.","嫩滑鸡肉与时蔬佐香辣沙嗲酱。"]},
+  {group:"starters", code:"20", name:["Deep-Fried King Prawns","Τηγανητές μεγάλες γαρίδες","酥炸大虾"], tags:[], description:["King prawns fried until golden.","Μεγάλες γαρίδες τηγανισμένες μέχρι να ροδίσουν.","大虾裹粉炸至金黄酥脆。"]},
+  {group:"starters", code:"21", name:["Assortment Dish for Two Persons","Συνδυασμός πιάτων για δύο άτομα","双人前菜拼盘"], tags:[], description:["A · 11, 12, 13, 14, 16, 18\nB · 11, 13, 15, 16, 19, 20","Α · 11, 12, 13, 14, 16, 18\nΒ · 11, 13, 15, 16, 19, 20","A款 · 11, 12, 13, 14, 16, 18\nB款 · 11, 13, 15, 16, 19, 20"]},
   // Dim Sum
-  {group:"starters", keywords:dimSum, code:"22", name:["Beef Satay","Σατέ μοσχαριού"], tags:[], description:["Beef and vegetables in satay sauce.","Μοσχάρι και λαχανικά σε σάλτσα σατέ."]},
-  {group:"starters", keywords:dimSum, code:"23", name:["Edamame","Ενταμάμε"], tags:[], description:["Young soybeans.","Πράσινα φασόλια σόγιας."]},
-  {group:"starters", keywords:dimSum, code:"24", name:["Wakame","Γουακάμε"], tags:[], description:["Wakame seaweed.","Φύκια γουακάμε."]},
-  {group:"starters", keywords:dimSum, code:"25", name:["Kimchi","Κίμτσι"], tags:["s"], description:["Spicy fermented vegetables.","Πικάντικα λαχανικά σε ζύμωση."]},
-  {group:"starters", keywords:dimSum, code:"26", name:["Nori Peanuts","Φιστίκια με νόρι"], tags:[], description:["Peanuts with nori seaweed.","Φιστίκια με φύκια νόρι."]},
-  {group:"starters", keywords:dimSum, code:"30", name:["Bao Zi","Μπάο Τζι"], tags:[], description:["Chinese steamed buns.","Κινέζικα ψωμάκια στον ατμό."]},
-  {group:"starters", keywords:dimSum, code:"31", name:["Crispy Chicken Bao Bun","Μπάο μπαν με τραγανό κοτόπουλο"], tags:[], description:["Soft steamed bun with crispy chicken.","Αφράτο ψωμάκι στον ατμό με τραγανό κοτόπουλο."]},
-  {group:"starters", keywords:dimSum, code:"32", name:["Five-Spice Beef Bao Bun","Μπάο μπαν με μοσχάρι και πέντε μπαχαρικά"], tags:[], description:["Soft steamed bun with spiced beef.","Αφράτο ψωμάκι στον ατμό με αρωματικό μοσχάρι."]},
-  {group:"starters", keywords:dimSum, code:"33", name:["Prawn Bao Bun","Μπάο μπαν με γαρίδες"], tags:[], description:["Soft steamed bun with prawns.","Αφράτο ψωμάκι στον ατμό με γαρίδες."]},
-  {group:"starters", keywords:dimSum, code:"34", name:["Xiao Long Steamed Bun","Σιάο Λονγκ Μπάο στον ατμό"], tags:[], description:["Traditional Chinese steamed dumplings with savoury filling and broth.","Παραδοσιακά κινέζικα ντάμπλινγκς στον ατμό με αλμυρή γέμιση και ζωμό."]},
+  {group:"starters", keywords:dimSum, code:"22", name:["Beef Satay","Σατέ μοσχαριού","沙嗲牛肉"], tags:[], description:["Beef and vegetables in satay sauce.","Μοσχάρι και λαχανικά σε σάλτσα σατέ.","牛肉与时蔬配浓香沙嗲酱。"]},
+  {group:"starters", keywords:dimSum, code:"23", name:["Edamame","Ενταμάμε","毛豆"], tags:[], description:["Young soybeans.","Πράσινα φασόλια σόγιας.","清香鲜嫩的盐水毛豆。"]},
+  {group:"starters", keywords:dimSum, code:"24", name:["Wakame","Γουακάμε","凉拌海草"], tags:[], description:["Wakame seaweed.","Φύκια γουακάμε.","清爽可口的裙带菜海草。"]},
+  {group:"starters", keywords:dimSum, code:"25", name:["Kimchi","Κίμτσι","韩式泡菜"], tags:["s"], description:["Spicy fermented vegetables.","Πικάντικα λαχανικά σε ζύμωση.","酸辣爽口的腌制蔬菜。"]},
+  {group:"starters", keywords:dimSum, code:"26", name:["Nori Peanuts","Φιστίκια με νόρι","海苔花生"], tags:[], description:["Peanuts with nori seaweed.","Φιστίκια με φύκια νόρι.","酥脆花生配咸香海苔。"]},
+  {group:"starters", keywords:dimSum, code:"30", name:["Bao Zi","Μπάο Τζι","中式包子"], tags:[], description:["Chinese steamed buns.","Κινέζικα ψωμάκια στον ατμό.","松软鲜香的传统中式蒸包。"]},
+  {group:"starters", keywords:dimSum, code:"31", name:["Crispy Chicken Bao Bun","Μπάο μπαν με τραγανό κοτόπουλο","脆鸡刈包"], tags:[], description:["Soft steamed bun with crispy chicken.","Αφράτο ψωμάκι στον ατμό με τραγανό κοτόπουλο.","松软蒸包夹入香脆炸鸡。"]},
+  {group:"starters", keywords:dimSum, code:"32", name:["Five-Spice Beef Bao Bun","Μπάο μπαν με μοσχάρι και πέντε μπαχαρικά","五香牛肉刈包"], tags:[], description:["Soft steamed bun with spiced beef.","Αφράτο ψωμάκι στον ατμό με αρωματικό μοσχάρι.","松软蒸包夹入浓郁五香牛肉。"]},
+  {group:"starters", keywords:dimSum, code:"33", name:["Prawn Bao Bun","Μπάο μπαν με γαρίδες","鲜虾刈包"], tags:[], description:["Soft steamed bun with prawns.","Αφράτο ψωμάκι στον ατμό με γαρίδες.","松软蒸包夹入鲜嫩大虾。"]},
+  {group:"starters", keywords:dimSum, code:"34", name:["Xiao Long Steamed Bun","Σιάο Λονγκ Μπάο στον ατμό","小笼包"], tags:[], description:["Traditional Chinese steamed dumplings with savoury filling and broth.","Παραδοσιακά κινέζικα ντάμπλινγκς στον ατμό με αλμυρή γέμιση και ζωμό.","皮薄多汁、内含鲜美汤汁的传统蒸小笼包。"]},
   // Soups
-  {group:"soups", code:"1", name:["Won-Ton Noodle Soup","Σούπα με γουόν τον και νουντλς"], tags:[], description:["Filled wontons and noodles in broth.","Γεμιστά γουόν τον και νουντλς σε ζωμό."]},
-  {group:"soups", code:"2", name:["Tomato Egg Drop Soup","Σούπα ντομάτας με αυγό"], tags:[], description:["Tomato soup with fine ribbons of egg.","Σούπα ντομάτας με λεπτές κορδέλες αυγού."]},
-  {group:"soups", code:"3", name:["Chicken and Sweet Corn Soup","Κοτόσουπα με γλυκό καλαμπόκι"], tags:[]},
-  {group:"soups", code:"4", name:["Crab Meat and Sweet Corn Soup","Σούπα με κρέας καβουριού και καλαμπόκι"], tags:[]},
-  {group:"soups", code:"5", name:["Hot and Sour Soup","Καυτή και ξινή σούπα"], tags:["s"], description:["Spicy, tangy Chinese soup with mixed vegetables.","Καυτερή και ξινή κινέζικη σούπα με ανάμεικτα λαχανικά."]},
-  {group:"soups", code:"6", name:["Chicken Noodle Soup","Κοτόσουπα με νουντλς"], tags:[]},
-  {group:"soups", code:"7", name:["Tom Yum Kung Soup","Σούπα Τομ Γιαμ Κουνγκ"], tags:["s"], description:["Hot and sour Thai prawn soup.","Καυτερή και ξινή ταϊλανδέζικη σούπα με γαρίδες."]},
+  {group:"soups", code:"1", name:["Won-Ton Noodle Soup","Σούπα με γουόν τον και νουντλς","云吞面汤"], tags:[], description:["Filled wontons and noodles in broth.","Γεμιστά γουόν τον και νουντλς σε ζωμό.","鲜美高汤配云吞与面条。"]},
+  {group:"soups", code:"2", name:["Tomato Egg Drop Soup","Σούπα ντομάτας με αυγό","番茄蛋花汤"], tags:[], description:["Tomato soup with fine ribbons of egg.","Σούπα ντομάτας με λεπτές κορδέλες αυγού.","酸甜清爽的番茄汤配嫩滑蛋花。"]},
+  {group:"soups", code:"3", name:["Chicken and Sweet Corn Soup","Κοτόσουπα με γλυκό καλαμπόκι","鸡蓉玉米羹"], tags:[]},
+  {group:"soups", code:"4", name:["Crab Meat and Sweet Corn Soup","Σούπα με κρέας καβουριού και καλαμπόκι","蟹肉玉米羹"], tags:[]},
+  {group:"soups", code:"5", name:["Hot and Sour Soup","Καυτή και ξινή σούπα","酸辣汤"], tags:["s"], description:["Spicy, tangy Chinese soup with mixed vegetables.","Καυτερή και ξινή κινέζικη σούπα με ανάμεικτα λαχανικά.","酸辣开胃、配以什锦蔬菜的经典中式汤品。"]},
+  {group:"soups", code:"6", name:["Chicken Noodle Soup","Κοτόσουπα με νουντλς","鸡肉汤面"], tags:[]},
+  {group:"soups", code:"7", name:["Tom Yum Kung Soup","Σούπα Τομ Γιαμ Κουνγκ","冬阴功鲜虾汤"], tags:["s"], description:["Hot and sour Thai prawn soup.","Καυτερή και ξινή ταϊλανδέζικη σούπα με γαρίδες.","酸辣鲜香的泰式冬阴功大虾汤。"]},
   // Vegetable Dishes
-  {group:"veg", code:"40", name:["Stir-Fried Mixed Vegetables","Τηγανητά ανάμεικτα λαχανικά"], tags:["v"]},
-  {group:"veg", code:"41", name:["Mapo Tofu","Μάπο τόφου"], tags:["v","s"], description:["Tofu in a spicy Sichuan sauce.","Τόφου με πικάντικη σάλτσα Σετσουάν."]},
-  {group:"veg", code:"42", name:["Dry Pot Vegetables","Λαχανικά Dry Pot"], tags:["v","s"], description:["Mixed vegetables stir-fried in a fragrant, spicy Sichuan-style sauce.","Ανάμεικτα λαχανικά στο γουόκ με αρωματική, πικάντικη σάλτσα Σετσουάν."]},
-  {group:"veg", code:"43", name:["Stir-Fried Bean Sprouts","Τηγανητές φύτρες φασολιών"], tags:["v"]},
-  {group:"veg", code:"44", name:["Chinese Mushrooms and Bamboo Shoots","Κινέζικα μανιτάρια και βλαστοί μπαμπού"], tags:["v"]},
-  {group:"veg", code:"45", name:["Stir-Fried Fresh Mushrooms","Τηγανητά φρέσκα μανιτάρια"], tags:["v"]},
-  {group:"veg", code:"46", name:["Stir-Fried Seasonal Vegetables","Τηγανητά λαχανικά εποχής"], tags:["v"]},
+  {group:"veg", code:"40", name:["Stir-Fried Mixed Vegetables","Τηγανητά ανάμεικτα λαχανικά","清炒杂菜"], tags:["v"]},
+  {group:"veg", code:"41", name:["Mapo Tofu","Μάπο τόφου","麻婆豆腐"], tags:["v","s"], description:["Tofu in a spicy Sichuan sauce.","Τόφου με πικάντικη σάλτσα Σετσουάν.","嫩滑豆腐配麻辣川味酱汁。"]},
+  {group:"veg", code:"42", name:["Dry Pot Vegetables","Λαχανικά Dry Pot","干锅时蔬"], tags:["v","s"], description:["Mixed vegetables stir-fried in a fragrant, spicy Sichuan-style sauce.","Ανάμεικτα λαχανικά στο γουόκ με αρωματική, πικάντικη σάλτσα Σετσουάν.","什锦蔬菜以川味香辣干锅风味旺火翻炒。"]},
+  {group:"veg", code:"43", name:["Stir-Fried Bean Sprouts","Τηγανητές φύτρες φασολιών","清炒豆芽"], tags:["v"]},
+  {group:"veg", code:"44", name:["Chinese Mushrooms and Bamboo Shoots","Κινέζικα μανιτάρια και βλαστοί μπαμπού","冬菇焖笋片"], tags:["v"]},
+  {group:"veg", code:"45", name:["Stir-Fried Fresh Mushrooms","Τηγανητά φρέσκα μανιτάρια","清炒鲜菇"], tags:["v"]},
+  {group:"veg", code:"46", name:["Stir-Fried Seasonal Vegetables","Τηγανητά λαχανικά εποχής","清炒时蔬"], tags:["v"]},
   // Chicken
-  {group:"chicken", code:"51", name:["Sweet and Sour Chicken","Γλυκόξινο κοτόπουλο"], tags:[], description:["Chicken and vegetables in a classic sweet-and-sour sauce.","Κοτόπουλο και λαχανικά σε κλασική γλυκόξινη σάλτσα."]},
-  {group:"chicken", code:"52", name:["Black Caramel Chicken","Κοτόπουλο με μαύρη καραμέλα"], tags:[], description:["Chicken glazed in a rich, sweet and savoury dark sauce.","Κοτόπουλο σε πλούσια, γλυκιά και αλμυρή σκούρα σάλτσα."]},
-  {group:"chicken", code:"53", name:["Chicken in Black Bean Sauce","Κοτόπουλο με σάλτσα από μαύρα φασόλια"], tags:["s"], description:["Chicken and vegetables stir-fried in a savoury, spicy black bean sauce.","Κοτόπουλο και λαχανικά στο γουόκ με πικάντικη σάλτσα μαύρων φασολιών."]},
-  {group:"chicken", code:"54", name:["Chicken Curry","Κοτόπουλο με κάρυ"], tags:["s"], description:["Chicken and vegetables cooked in a spiced Chinese curry sauce.","Κοτόπουλο και λαχανικά σε πικάντικη κινέζικη σάλτσα κάρυ."]},
-  {group:"chicken", code:"55", name:["Gong Bao Chicken in Hot Chilli Sauce","Κοτόπουλο Γκονγκ Μπάο με καυτερή σάλτσα τσίλι"], tags:["s"], description:["Stir-fried chicken and vegetables in a spicy, savoury chilli sauce.","Κοτόπουλο και λαχανικά στο γουόκ με καυτερή, αλμυρή σάλτσα τσίλι."]},
-  {group:"chicken", code:"56", name:["Salt and Pepper Chicken","Κοτόπουλο με αλάτι και πιπέρι"], tags:["s"], description:["Crispy chicken tossed in spicy salt-and-pepper seasoning.","Τραγανό κοτόπουλο με πικάντικο μείγμα αλατιού και πιπεριού."]},
-  {group:"chicken", code:"57", name:["Fried Chicken Balls with Chips","Τηγανητές κοτομπουκιές με πατάτες"], tags:[]},
+  {group:"chicken", code:"51", name:["Sweet and Sour Chicken","Γλυκόξινο κοτόπουλο","咕噜鸡"], tags:[], description:["Chicken and vegetables in a classic sweet-and-sour sauce.","Κοτόπουλο και λαχανικά σε κλασική γλυκόξινη σάλτσα.","鸡肉与时蔬佐经典酸甜糖醋酱。"]},
+  {group:"chicken", code:"52", name:["Black Caramel Chicken","Κοτόπουλο με μαύρη καραμέλα","黑焦糖酱汁鸡"], tags:[], description:["Chicken glazed in a rich, sweet and savoury dark sauce.","Κοτόπουλο σε πλούσια, γλυκιά και αλμυρή σκούρα σάλτσα.","裹满浓郁甜咸深色焦糖酱汁的嫩鸡。"]},
+  {group:"chicken", code:"53", name:["Chicken in Black Bean Sauce","Κοτόπουλο με σάλτσα από μαύρα φασόλια","豉汁炒鸡"], tags:["s"], description:["Chicken and vegetables stir-fried in a savoury, spicy black bean sauce.","Κοτόπουλο και λαχανικά στο γουόκ με πικάντικη σάλτσα μαύρων φασολιών.","鸡肉与时蔬佐鲜香微辣豆豉酱大火爆炒。"]},
+  {group:"chicken", code:"54", name:["Chicken Curry","Κοτόπουλο με κάρυ","咖喱鸡"], tags:["s"], description:["Chicken and vegetables cooked in a spiced Chinese curry sauce.","Κοτόπουλο και λαχανικά σε πικάντικη κινέζικη σάλτσα κάρυ.","鸡肉与时蔬慢炖于香浓微辣的中式咖喱酱汁中。"]},
+  {group:"chicken", code:"55", name:["Gong Bao Chicken in Hot Chilli Sauce","Κοτόπουλο Γκονγκ Μπάο με καυτερή σάλτσα τσίλι","宫保鸡丁"], tags:["s"], description:["Stir-fried chicken and vegetables in a spicy, savoury chilli sauce.","Κοτόπουλο και λαχανικά στο γουόκ με καυτερή, αλμυρή σάλτσα τσίλι.","鸡肉与时蔬佐香辣宫保酱汁旺火爆炒。"]},
+  {group:"chicken", code:"56", name:["Salt and Pepper Chicken","Κοτόπουλο με αλάτι και πιπέρι","椒盐鸡块"], tags:["s"], description:["Crispy chicken tossed in spicy salt-and-pepper seasoning.","Τραγανό κοτόπουλο με πικάντικο μείγμα αλατιού και πιπεριού.","外酥里嫩的鸡块拌入辛香椒盐调味。"]},
+  {group:"chicken", code:"57", name:["Fried Chicken Balls with Chips","Τηγανητές κοτομπουκιές με πατάτες","炸鸡球配薯条"], tags:[]},
   // Duck
-  {group:"duck", code:"71", name:["Cantonese-Style Roast Duck","Καντονέζικη ψητή πάπια"], tags:[], description:["Slow-roasted duck seasoned in traditional Cantonese style.","Ψητή πάπια με παραδοσιακή καντονέζικη μαρινάδα."]},
-  {group:"duck", code:"72", name:["Crispy Duck with Pancakes and Salad","Τραγανή πάπια με πίτες και σαλάτα"], tags:[]},
-  {group:"duck", code:"73", name:["Roast Duck in Orange Sauce","Ψητή πάπια με σάλτσα πορτοκαλιού"], tags:[]},
+  {group:"duck", code:"71", name:["Cantonese-Style Roast Duck","Καντονέζικη ψητή πάπια","广式烧鸭"], tags:[], description:["Slow-roasted duck seasoned in traditional Cantonese style.","Ψητή πάπια με παραδοσιακή καντονέζικη μαρινάδα.","以传统广式香料腌制慢烤而成的风味烧鸭。"]},
+  {group:"duck", code:"72", name:["Crispy Duck with Pancakes and Salad","Τραγανή πάπια με πίτες και σαλάτα","香酥鸭配薄饼蔬菜"], tags:[]},
+  {group:"duck", code:"73", name:["Roast Duck in Orange Sauce","Ψητή πάπια με σάλτσα πορτοκαλιού","香橙烧鸭"], tags:[]},
   // Beef
-  {group:"beef", code:"81", name:["Beef in Black Bean Sauce","Μοσχάρι με σάλτσα από μαύρα φασόλια"], tags:["s"], description:["Beef and vegetables stir-fried in a savoury, spicy black bean sauce.","Μοσχάρι και λαχανικά στο γουόκ με πικάντικη σάλτσα μαύρων φασολιών."]},
-  {group:"beef", code:"82", name:["Beef with Ginger and Spring Onions","Μοσχάρι με τζίντζερ και φρέσκο κρεμμύδι"], tags:[]},
-  {group:"beef", code:"83", name:["Beef Curry","Μοσχάρι με κάρυ"], tags:["s"], description:["Beef and vegetables cooked in a spiced Chinese curry sauce.","Μοσχάρι και λαχανικά σε πικάντικη κινέζικη σάλτσα κάρυ."]},
-  {group:"beef", code:"84", name:["Mongolian Spicy Crispy Beef","Τραγανό μοσχάρι με μογγολική πικάντικη σάλτσα"], tags:["s"], description:["Crispy beef and vegetables tossed in a rich, spicy sweet-savoury sauce.","Τραγανό μοσχάρι και λαχανικά σε πλούσια, πικάντικη γλυκοαλμυρή σάλτσα."]},
-  {group:"beef", code:"85", name:["BBQ Beef","Μοσχάρι BBQ"], tags:["s"], description:["Stir-fried beef and vegetables in a smoky, slightly spicy BBQ sauce.","Μοσχάρι και λαχανικά στο γουόκ με καπνιστή, ελαφρώς πικάντικη σάλτσα BBQ."]},
-  {group:"beef", code:"86", name:["Szechuan Beef","Μοσχάρι Σετσουάν"], tags:["s"], description:["Beef and vegetables stir-fried in a bold, spicy Sichuan sauce.","Μοσχάρι και λαχανικά στο γουόκ με έντονη, καυτερή σάλτσα Σετσουάν."]},
-  {group:"beef", code:"87", name:["Beef with Eggplant in Garlic Sauce","Μοσχάρι με μελιτζάνα σε σάλτσα σκόρδου"], tags:["s"]},
-  {group:"beef", code:"88", name:["Szechuan Spicy Boiled Beef","Βραστό μοσχάρι Σετσουάν με καυτερή σάλτσα"], tags:["s"], description:["Sliced beef and vegetables poached in a fiery Sichuan chilli broth.","Φέτες μοσχαριού και λαχανικά σε καυτερό ζωμό τσίλι Σετσουάν."]},
-  {group:"beef", code:"89", name:["Five-Spice Beef with Vegetables","Μοσχάρι με πέντε μπαχαρικά και λαχανικά"], tags:[], description:["Beef and vegetables stir-fried with aromatic Chinese five-spice seasoning.","Μοσχάρι και λαχανικά στο γουόκ με αρωματικό κινέζικο μείγμα πέντε μπαχαρικών."]},
+  {group:"beef", code:"81", name:["Beef in Black Bean Sauce","Μοσχάρι με σάλτσα από μαύρα φασόλια","豉汁牛肉"], tags:["s"], description:["Beef and vegetables stir-fried in a savoury, spicy black bean sauce.","Μοσχάρι και λαχανικά στο γουόκ με πικάντικη σάλτσα μαύρων φασολιών.","牛肉与时蔬佐鲜香微辣豆豉酱大火快炒。"]},
+  {group:"beef", code:"82", name:["Beef with Ginger and Spring Onions","Μοσχάρι με τζίντζερ και φρέσκο κρεμμύδι","姜葱牛肉"], tags:[]},
+  {group:"beef", code:"83", name:["Beef Curry","Μοσχάρι με κάρυ","咖喱牛肉"], tags:["s"], description:["Beef and vegetables cooked in a spiced Chinese curry sauce.","Μοσχάρι και λαχανικά σε πικάντικη κινέζικη σάλτσα κάρυ.","牛肉与时蔬配香浓微辣的中式咖喱酱汁。"]},
+  {group:"beef", code:"84", name:["Mongolian Spicy Crispy Beef","Τραγανό μοσχάρι με μογγολική πικάντικη σάλτσα","香辣蒙古脆牛柳"], tags:["s"], description:["Crispy beef and vegetables tossed in a rich, spicy sweet-savoury sauce.","Τραγανό μοσχάρι και λαχανικά σε πλούσια, πικάντικη γλυκοαλμυρή σάλτσα.","香脆牛柳与时蔬拌入浓郁香辣的甜咸酱汁。"]},
+  {group:"beef", code:"85", name:["BBQ Beef","Μοσχάρι BBQ","烧烤酱牛肉"], tags:["s"], description:["Stir-fried beef and vegetables in a smoky, slightly spicy BBQ sauce.","Μοσχάρι και λαχανικά στο γουόκ με καπνιστή, ελαφρώς πικάντικη σάλτσα BBQ.","牛肉与时蔬佐微辣烟熏风味烧烤酱翻炒。"]},
+  {group:"beef", code:"86", name:["Szechuan Beef","Μοσχάρι Σετσουάν","川味牛肉"], tags:["s"], description:["Beef and vegetables stir-fried in a bold, spicy Sichuan sauce.","Μοσχάρι και λαχανικά στο γουόκ με έντονη, καυτερή σάλτσα Σετσουάν.","牛肉与时蔬佐浓郁热辣的川味酱汁快炒。"]},
+  {group:"beef", code:"87", name:["Beef with Eggplant in Garlic Sauce","Μοσχάρι με μελιτζάνα σε σάλτσα σκόρδου","蒜香茄子牛肉"], tags:["s"]},
+  {group:"beef", code:"88", name:["Szechuan Spicy Boiled Beef","Βραστό μοσχάρι Σετσουάν με καυτερή σάλτσα","川味水煮牛肉"], tags:["s"], description:["Sliced beef and vegetables poached in a fiery Sichuan chilli broth.","Φέτες μοσχαριού και λαχανικά σε καυτερό ζωμό τσίλι Σετσουάν.","嫩滑牛肉片与时蔬浸润在热辣鲜香的川味红汤中。"]},
+  {group:"beef", code:"89", name:["Five-Spice Beef with Vegetables","Μοσχάρι με πέντε μπαχαρικά και λαχανικά","五香时蔬牛肉"], tags:[], description:["Beef and vegetables stir-fried with aromatic Chinese five-spice seasoning.","Μοσχάρι και λαχανικά στο γουόκ με αρωματικό κινέζικο μείγμα πέντε μπαχαρικών.","牛肉与时蔬配香气浓郁的中式五香调味翻炒。"]},
   // Pork
-  {group:"pork", code:"101", name:["Sweet and Sour Pork","Γλυκόξινο χοιρινό"], tags:[], description:["Pork and vegetables in a classic sweet-and-sour sauce.","Χοιρινό και λαχανικά σε κλασική γλυκόξινη σάλτσα."]},
-  {group:"pork", code:"102", name:["Cantonese Roast Pork “Cha-Siu”","Καντονέζικο ψητό χοιρινό «Τσα Σιού»"], tags:[], description:["Cantonese-style roast pork with a sweet, savoury glaze.","Καντονέζικο ψητό χοιρινό με γλυκοαλμυρό γλάσο."]},
+  {group:"pork", code:"101", name:["Sweet and Sour Pork","Γλυκόξινο χοιρινό","咕噜肉"], tags:[], description:["Pork and vegetables in a classic sweet-and-sour sauce.","Χοιρινό και λαχανικά σε κλασική γλυκόξινη σάλτσα.","猪肉与时蔬佐经典酸甜糖醋酱。"]},
+  {group:"pork", code:"102", name:["Cantonese Roast Pork “Cha-Siu”","Καντονέζικο ψητό χοιρινό «Τσα Σιού»","广式叉烧"], tags:[], description:["Cantonese-style roast pork with a sweet, savoury glaze.","Καντονέζικο ψητό χοιρινό με γλυκοαλμυρό γλάσο.","外层裹有咸甜蜜汁的广式烤叉烧。"]},
   // Sizzling Satay
-  {group:"satay", code:"111", name:["Beef Satay","Σατέ μοσχαριού"], tags:["s"]},
-  {group:"satay", code:"112", name:["Chicken Satay","Σατέ κοτόπουλου"], tags:["s"]},
-  {group:"satay", code:"113", name:["Prawn Satay","Σατέ γαρίδας"], tags:["s"]},
-  {group:"satay", code:"114", name:["Mix Special Satay","Σπέσιαλ ανάμεικτο σατέ"], tags:["s"], description:["A mix of meats and prawns with vegetables in satay sauce.","Ανάμεικτα κρέατα και γαρίδες με λαχανικά σε σάλτσα σατέ."]},
+  {group:"satay", code:"111", name:["Beef Satay","Σατέ μοσχαριού","铁板沙嗲牛肉"], tags:["s"]},
+  {group:"satay", code:"112", name:["Chicken Satay","Σατέ κοτόπουλου","铁板沙嗲鸡肉"], tags:["s"]},
+  {group:"satay", code:"113", name:["Prawn Satay","Σατέ γαρίδας","铁板沙嗲大虾"], tags:["s"]},
+  {group:"satay", code:"114", name:["Mix Special Satay","Σπέσιαλ ανάμεικτο σατέ","铁板招牌什锦沙嗲"], tags:["s"], description:["A mix of meats and prawns with vegetables in satay sauce.","Ανάμεικτα κρέατα και γαρίδες με λαχανικά σε σάλτσα σατέ.","多种肉类、大虾与时蔬配浓郁沙嗲酱。"]},
   // Sauces
-  {group:"sauces", code:"121", name:["Sweet and Sour Sauce","Γλυκόξινη σάλτσα"], tags:[]},
-  {group:"sauces", code:"122", name:["BBQ Sauce","Σάλτσα BBQ"], tags:["s"]},
-  {group:"sauces", code:"123", name:["Curry Sauce","Σάλτσα κάρυ"], tags:["s"]},
-  {group:"sauces", code:"124", name:["Satay Sauce","Σάλτσα σατέ"], tags:["s"], description:["Rich, spicy Asian sauce with a savoury nutty flavour.","Πλούσια, πικάντικη ασιατική σάλτσα με αλμυρή γεύση ξηρών καρπών."]},
-  {group:"sauces", code:"125", name:["Plum Sauce","Σάλτσα δαμάσκηνου"], tags:[], description:["Sweet and fruity Chinese dipping sauce.","Γλυκιά και φρουτώδης κινέζικη σάλτσα."]},
-  {group:"sauces", code:"126", name:["Teriyaki Sauce","Σάλτσα τεριγιάκι"], tags:[], description:["Sweet and savoury soy-based glaze.","Γλυκοαλμυρή σάλτσα με βάση τη σόγια."]},
+  {group:"sauces", code:"121", name:["Sweet and Sour Sauce","Γλυκόξινη σάλτσα","糖醋酱"], tags:[]},
+  {group:"sauces", code:"122", name:["BBQ Sauce","Σάλτσα BBQ","烧烤酱"], tags:["s"]},
+  {group:"sauces", code:"123", name:["Curry Sauce","Σάλτσα κάρυ","咖喱酱"], tags:["s"]},
+  {group:"sauces", code:"124", name:["Satay Sauce","Σάλτσα σατέ","沙嗲酱"], tags:["s"], description:["Rich, spicy Asian sauce with a savoury nutty flavour.","Πλούσια, πικάντικη ασιατική σάλτσα με αλμυρή γεύση ξηρών καρπών.","浓香微辣、带有坚果风味的经典亚洲沙嗲酱。"]},
+  {group:"sauces", code:"125", name:["Plum Sauce","Σάλτσα δαμάσκηνου","梅子酱"], tags:[], description:["Sweet and fruity Chinese dipping sauce.","Γλυκιά και φρουτώδης κινέζικη σάλτσα.","酸甜果香的中式蘸酱。"]},
+  {group:"sauces", code:"126", name:["Teriyaki Sauce","Σάλτσα τεριγιάκι","照烧酱"], tags:[], description:["Sweet and savoury soy-based glaze.","Γλυκοαλμυρή σάλτσα με βάση τη σόγια.","以酱油为底、咸甜醇厚的照烧酱汁。"]},
   // Squid & Fish
-  {group:"fish", code:"131", name:["Squid with Ginger and Spring Onions","Καλαμάρι με τζίντζερ και φρέσκο κρεμμύδι"], tags:[]},
-  {group:"fish", code:"132", name:["Salt and Pepper Squid","Καλαμάρι με αλάτι και πιπέρι"], tags:["s"], description:["Crispy squid tossed in spicy salt-and-pepper seasoning.","Τραγανό καλαμάρι με πικάντικο μείγμα αλατιού και πιπεριού."]},
-  {group:"fish", code:"141", name:["Sweet and Sour Fish","Γλυκόξινο ψάρι"], tags:[], description:["Fish and vegetables in a classic sweet-and-sour sauce.","Ψάρι και λαχανικά σε κλασική γλυκόξινη σάλτσα."]},
-  {group:"fish", code:"142", name:["Fish in Hot Garlic Sauce","Ψάρι με καυτερή σάλτσα σκόρδου"], tags:["s"]},
-  {group:"fish", code:"143", name:["Szechuan Spicy Boiled Fish","Βραστό ψάρι Σετσουάν με καυτερή σάλτσα"], tags:["s"], description:["Tender fish and vegetables poached in a fiery Sichuan chilli broth.","Τρυφερό ψάρι και λαχανικά σε καυτερό ζωμό τσίλι Σετσουάν."]},
-  {group:"fish", code:"144", name:["Steamed Fish","Ψάρι στον ατμό"], tags:[]},
+  {group:"fish", code:"131", name:["Squid with Ginger and Spring Onions","Καλαμάρι με τζίντζερ και φρέσκο κρεμμύδι","姜葱鱿鱼"], tags:[]},
+  {group:"fish", code:"132", name:["Salt and Pepper Squid","Καλαμάρι με αλάτι και πιπέρι","椒盐鱿鱼"], tags:["s"], description:["Crispy squid tossed in spicy salt-and-pepper seasoning.","Τραγανό καλαμάρι με πικάντικο μείγμα αλατιού και πιπεριού.","香酥鱿鱼拌入辛香椒盐调味。"]},
+  {group:"fish", code:"141", name:["Sweet and Sour Fish","Γλυκόξινο ψάρι","糖醋鱼片"], tags:[], description:["Fish and vegetables in a classic sweet-and-sour sauce.","Ψάρι και λαχανικά σε κλασική γλυκόξινη σάλτσα.","鱼肉与时蔬佐经典酸甜糖醋酱。"]},
+  {group:"fish", code:"142", name:["Fish in Hot Garlic Sauce","Ψάρι με καυτερή σάλτσα σκόρδου","香辣蒜蓉鱼片"], tags:["s"]},
+  {group:"fish", code:"143", name:["Szechuan Spicy Boiled Fish","Βραστό ψάρι Σετσουάν με καυτερή σάλτσα","川味水煮鱼"], tags:["s"], description:["Tender fish and vegetables poached in a fiery Sichuan chilli broth.","Τρυφερό ψάρι και λαχανικά σε καυτερό ζωμό τσίλι Σετσουάν.","鲜嫩鱼片与时蔬浸润在麻辣鲜香的川味红汤中。"]},
+  {group:"fish", code:"144", name:["Steamed Fish","Ψάρι στον ατμό","清蒸鱼"], tags:[]},
   // Crab
-  {group:"crab", code:"151", name:["Oriental Crab","Ανατολίτικο καβούρι"], tags:[], description:["Crab stir-fried in a fragrant, savoury Chinese house sauce.","Καβούρι στο γουόκ με αρωματική, αλμυρή κινέζικη σάλτσα."]},
-  {group:"crab", code:"152", name:["Curry Crab","Καβούρι με κάρυ"], tags:["s"], description:["Crab simmered in a rich, spicy curry sauce.","Καβούρι σε πλούσια, πικάντικη σάλτσα κάρυ."]},
-  {group:"crab", code:"153", name:["Crab in Chilli Sauce","Καβούρι σε σάλτσα τσίλι"], tags:["s"]},
+  {group:"crab", code:"151", name:["Oriental Crab","Ανατολίτικο καβούρι","中式风味炒蟹"], tags:[], description:["Crab stir-fried in a fragrant, savoury Chinese house sauce.","Καβούρι στο γουόκ με αρωματική, αλμυρή κινέζικη σάλτσα.","鲜蟹配秘制鲜香中式酱汁大火翻炒。"]},
+  {group:"crab", code:"152", name:["Curry Crab","Καβούρι με κάρυ","咖喱蟹"], tags:["s"], description:["Crab simmered in a rich, spicy curry sauce.","Καβούρι σε πλούσια, πικάντικη σάλτσα κάρυ.","鲜蟹炖煮于浓香微辣的咖喱酱汁中。"]},
+  {group:"crab", code:"153", name:["Crab in Chilli Sauce","Καβούρι σε σάλτσα τσίλι","香辣炒蟹"], tags:["s"]},
   // King Prawns
-  {group:"prawns", code:"161", name:["Deep-Fried Sesame Prawns","Τηγανητές γαρίδες με σουσάμι"], tags:[]},
-  {group:"prawns", code:"162", name:["Sweet and Sour Prawns","Γαρίδες με γλυκόξινη σάλτσα"], tags:[], description:["King prawns and vegetables in a classic sweet-and-sour sauce.","Μεγάλες γαρίδες και λαχανικά σε κλασική γλυκόξινη σάλτσα."]},
-  {group:"prawns", code:"163", name:["Prawns in Hot Garlic Sauce","Γαρίδες με καυτερή σάλτσα σκόρδου"], tags:["s"]},
-  {group:"prawns", code:"164", name:["Hong Kong-Style Salt and Pepper King Prawns","Μεγάλες γαρίδες με αλάτι και πιπέρι σε στιλ Χονγκ Κονγκ"], tags:["s"], description:["Crispy king prawns tossed in spicy salt-and-pepper seasoning.","Τραγανές μεγάλες γαρίδες με πικάντικο μείγμα αλατιού και πιπεριού."]},
-  {group:"prawns", code:"165", name:["Prawns in Black Bean Sauce","Γαρίδες με σάλτσα από μαύρα φασόλια"], tags:["s"], description:["King prawns and vegetables stir-fried in a savoury, spicy black bean sauce.","Μεγάλες γαρίδες και λαχανικά στο γουόκ με πικάντικη σάλτσα μαύρων φασολιών."]},
-  {group:"prawns", code:"166", name:["Green Curry Prawns","Γαρίδες με πράσινο κάρυ"], tags:["s"], description:["King prawns and vegetables in a fragrant, spicy green curry sauce.","Μεγάλες γαρίδες και λαχανικά σε αρωματική, πικάντικη σάλτσα πράσινου κάρυ."]},
-  {group:"prawns", code:"167", name:["Two Ways Lobster","Αστακός με δύο τρόπους"], tags:[], description:["Please reserve in advance.","Κατόπιν παραγγελίας."]},
+  {group:"prawns", code:"161", name:["Deep-Fried Sesame Prawns","Τηγανητές γαρίδες με σουσάμι","芝麻炸虾"], tags:[]},
+  {group:"prawns", code:"162", name:["Sweet and Sour Prawns","Γαρίδες με γλυκόξινη σάλτσα","糖醋大虾"], tags:[], description:["King prawns and vegetables in a classic sweet-and-sour sauce.","Μεγάλες γαρίδες και λαχανικά σε κλασική γλυκόξινη σάλτσα.","大虾与时蔬佐经典酸甜糖醋酱。"]},
+  {group:"prawns", code:"163", name:["Prawns in Hot Garlic Sauce","Γαρίδες με καυτερή σάλτσα σκόρδου","香辣蒜蓉大虾"], tags:["s"]},
+  {group:"prawns", code:"164", name:["Hong Kong-Style Salt and Pepper King Prawns","Μεγάλες γαρίδες με αλάτι και πιπέρι σε στιλ Χονγκ Κονγκ","港式椒盐大虾"], tags:["s"], description:["Crispy king prawns tossed in spicy salt-and-pepper seasoning.","Τραγανές μεγάλες γαρίδες με πικάντικο μείγμα αλατιού και πιπεριού.","香酥大虾拌入辛香椒盐调味。"]},
+  {group:"prawns", code:"165", name:["Prawns in Black Bean Sauce","Γαρίδες με σάλτσα από μαύρα φασόλια","豉汁大虾"], tags:["s"], description:["King prawns and vegetables stir-fried in a savoury, spicy black bean sauce.","Μεγάλες γαρίδες και λαχανικά στο γουόκ με πικάντικη σάλτσα μαύρων φασολιών.","大虾与时蔬佐鲜香微辣豆豉酱大火爆炒。"]},
+  {group:"prawns", code:"166", name:["Green Curry Prawns","Γαρίδες με πράσινο κάρυ","青咖喱大虾"], tags:["s"], description:["King prawns and vegetables in a fragrant, spicy green curry sauce.","Μεγάλες γαρίδες και λαχανικά σε αρωματική, πικάντικη σάλτσα πράσινου κάρυ.","大虾与时蔬配清香微辣的青咖喱酱汁。"]},
+  {group:"prawns", code:"167", name:["Two Ways Lobster","Αστακός με δύο τρόπους","龙虾两吃"], tags:[], description:["Please reserve in advance.","Κατόπιν παραγγελίας.","需提前预订。"]},
   // Rice
-  {group:"rice", code:"191", name:["Special Fried Rice","Σπέσιαλ τηγανητό ρύζι"], tags:[], description:["Fried rice with mixed meats, prawns, egg and vegetables.","Τηγανητό ρύζι με ανάμεικτα κρέατα, γαρίδες, αυγό και λαχανικά."]},
-  {group:"rice", code:"192", name:["King Prawn Fried Rice","Τηγανητό ρύζι με μεγάλες γαρίδες"], tags:[]},
-  {group:"rice", code:"193", name:["Egg Fried Rice","Τηγανητό ρύζι με αυγό"], tags:[]},
-  {group:"rice", code:"194", name:["Steamed Rice","Ρύζι ατμού"], tags:[]},
-  {group:"rice", code:"195", name:["Beef Fried Rice","Τηγανητό ρύζι με μοσχάρι"], tags:[]},
-  {group:"rice", code:"196", name:["Chicken Fried Rice","Τηγανητό ρύζι με κοτόπουλο"], tags:[]},
-  {group:"rice", code:"197", name:["Vegetable Fried Rice","Τηγανητό ρύζι με λαχανικά"], tags:[]},
+  {group:"rice", code:"191", name:["Special Fried Rice","Σπέσιαλ τηγανητό ρύζι","招牌什锦炒饭"], tags:[], description:["Fried rice with mixed meats, prawns, egg and vegetables.","Τηγανητό ρύζι με ανάμεικτα κρέατα, γαρίδες, αυγό και λαχανικά.","集合多种肉类、大虾、鸡蛋与蔬菜的招牌炒饭。"]},
+  {group:"rice", code:"192", name:["King Prawn Fried Rice","Τηγανητό ρύζι με μεγάλες γαρίδες","大虾炒饭"], tags:[]},
+  {group:"rice", code:"193", name:["Egg Fried Rice","Τηγανητό ρύζι με αυγό","蛋炒饭"], tags:[]},
+  {group:"rice", code:"194", name:["Steamed Rice","Ρύζι ατμού","白米饭"], tags:[]},
+  {group:"rice", code:"195", name:["Beef Fried Rice","Τηγανητό ρύζι με μοσχάρι","牛肉炒饭"], tags:[]},
+  {group:"rice", code:"196", name:["Chicken Fried Rice","Τηγανητό ρύζι με κοτόπουλο","鸡肉炒饭"], tags:[]},
+  {group:"rice", code:"197", name:["Vegetable Fried Rice","Τηγανητό ρύζι με λαχανικά","时蔬炒饭"], tags:[]},
   // Chips
-  {group:"chips", code:"199", name:["Chips","Πατάτες τηγανητές"], tags:[]},
-  {group:"chips", code:"200", name:["Salt and Pepper Chips with Garlic","Πατάτες τηγανητές με αλάτι, πιπέρι και σκόρδο"], tags:["s"], description:["Crispy chips and vegetables tossed in spicy salt-and-pepper seasoning with garlic.","Τραγανές τηγανητές πατάτες και λαχανικά με πικάντικο μείγμα αλατιού, πιπεριού και σκόρδου."]},
+  {group:"chips", code:"199", name:["Chips","Πατάτες τηγανητές","炸薯条"], tags:[]},
+  {group:"chips", code:"200", name:["Salt and Pepper Chips with Garlic","Πατάτες τηγανητές με αλάτι, πιπέρι και σκόρδο","蒜香椒盐薯条"], tags:["s"], description:["Crispy chips and vegetables tossed in spicy salt-and-pepper seasoning with garlic.","Τραγανές τηγανητές πατάτες και λαχανικά με πικάντικο μείγμα αλατιού, πιπεριού και σκόρδου.","香脆薯条与蔬菜拌入蒜香辛辣椒盐调味。"]},
   // Noodles
-  {group:"noodles", code:"201", name:["King Prawn Chow Mein","Τσάο μέιν με μεγάλες γαρίδες"], tags:[]},
-  {group:"noodles", code:"202", name:["Chicken Chow Mein","Τσάο μέιν με κοτόπουλο"], tags:[]},
-  {group:"noodles", code:"203", name:["Pork Chow Mein","Τσάο μέιν με χοιρινό"], tags:[]},
-  {group:"noodles", code:"204", name:["Beef Chow Mein","Τσάο μέιν με μοσχάρι"], tags:[]},
-  {group:"noodles", code:"205", name:["Vegetable Chow Mein","Τσάο μέιν με λαχανικά"], tags:[]},
-  {group:"noodles", code:"206", name:["Special Chow Mein","Σπέσιαλ τσάο μέιν"], tags:[], description:["Stir-fried noodles with mixed meats, prawns and vegetables.","Τηγανητά νουντλς με ανάμεικτα κρέατα, γαρίδες και λαχανικά."]},
-  {group:"noodles", code:"207", name:["Plain Chow Mein","Τηγανητά απλά νουντλς"], tags:[]},
-  {group:"noodles", code:"208", name:["Chicken Rice Noodles","Νουντλς ρυζιού με κοτόπουλο"], tags:[]},
-  {group:"noodles", code:"209", name:["Vegetable Rice Noodles","Νουντλς ρυζιού με λαχανικά"], tags:[]},
-  {group:"noodles", code:"210", name:["Singapore-Style Rice Noodles","Νουντλς ρυζιού σε στιλ Σιγκαπούρης"], tags:["s"], description:["Thin rice noodles stir-fried with curry spices, vegetables, meats and prawns.","Λεπτά νουντλς ρυζιού στο γουόκ με κάρυ, λαχανικά, κρέατα και γαρίδες."]},
+  {group:"noodles", code:"201", name:["King Prawn Chow Mein","Τσάο μέιν με μεγάλες γαρίδες","大虾炒面"], tags:[]},
+  {group:"noodles", code:"202", name:["Chicken Chow Mein","Τσάο μέιν με κοτόπουλο","鸡肉炒面"], tags:[]},
+  {group:"noodles", code:"203", name:["Pork Chow Mein","Τσάο μέιν με χοιρινό","猪肉炒面"], tags:[]},
+  {group:"noodles", code:"204", name:["Beef Chow Mein","Τσάο μέιν με μοσχάρι","牛肉炒面"], tags:[]},
+  {group:"noodles", code:"205", name:["Vegetable Chow Mein","Τσάο μέιν με λαχανικά","时蔬炒面"], tags:[]},
+  {group:"noodles", code:"206", name:["Special Chow Mein","Σπέσιαλ τσάο μέιν","招牌什锦炒面"], tags:[], description:["Stir-fried noodles with mixed meats, prawns and vegetables.","Τηγανητά νουντλς με ανάμεικτα κρέατα, γαρίδες και λαχανικά.","多种肉类、大虾与时蔬大火翻炒的面条。"]},
+  {group:"noodles", code:"207", name:["Plain Chow Mein","Τηγανητά απλά νουντλς","素炒面"], tags:[]},
+  {group:"noodles", code:"208", name:["Chicken Rice Noodles","Νουντλς ρυζιού με κοτόπουλο","鸡肉炒米粉"], tags:[]},
+  {group:"noodles", code:"209", name:["Vegetable Rice Noodles","Νουντλς ρυζιού με λαχανικά","时蔬炒米粉"], tags:[]},
+  {group:"noodles", code:"210", name:["Singapore-Style Rice Noodles","Νουντλς ρυζιού σε στιλ Σιγκαπούρης","星洲炒米粉"], tags:["s"], description:["Thin rice noodles stir-fried with curry spices, vegetables, meats and prawns.","Λεπτά νουντλς ρυζιού στο γουόκ με κάρυ, λαχανικά, κρέατα και γαρίδες.","细米粉配咖喱香料、时蔬、肉类与大虾大火翻炒。"]},
   // Kids’ Menu
-  {group:"kids", code:"A", name:["Fried Chicken Nuggets","Τηγανητές κοτομπουκιές"], tags:[]},
-  {group:"kids", code:"B", name:["Chicken Satay","Σατέ κοτόπουλου"], tags:[]},
-  {group:"kids", code:"C", name:["Fried Meatballs","Τηγανητά κεφτεδάκια"], tags:[]},
+  {group:"kids", code:"A", name:["Fried Chicken Nuggets","Τηγανητές κοτομπουκιές","炸鸡块"], tags:[]},
+  {group:"kids", code:"B", name:["Chicken Satay","Σατέ κοτόπουλου","沙嗲鸡肉"], tags:[]},
+  {group:"kids", code:"C", name:["Fried Meatballs","Τηγανητά κεφτεδάκια","炸肉丸"], tags:[]},
   // Special Menu
-  {group:"special", code:"A", name:["Sweet and Sour Chicken","Γλυκόξινο κοτόπουλο"], tags:[]},
-  {group:"special", code:"B", name:["Chicken Curry","Κοτόπουλο με κάρυ"], tags:["s"]},
-  {group:"special", code:"C", name:["Salt and Pepper Chicken","Κοτόπουλο με αλάτι και πιπέρι"], tags:["s"]},
-  {group:"special", code:"D", name:["Chicken Chow Mein","Τσάο μέιν με κοτόπουλο"], tags:[]},
-  {group:"special", code:"E", name:["Cha-Siu Roast Pork","Ψητό χοιρινό «Τσα Σιού»"], tags:[], description:["Cantonese-style roast pork with a sweet, savoury glaze.","Καντονέζικο ψητό χοιρινό με γλυκοαλμυρό γλάσο."]},
+  {group:"special", code:"A", name:["Sweet and Sour Chicken","Γλυκόξινο κοτόπουλο","咕噜鸡"], tags:[]},
+  {group:"special", code:"B", name:["Chicken Curry","Κοτόπουλο με κάρυ","咖喱鸡"], tags:["s"]},
+  {group:"special", code:"C", name:["Salt and Pepper Chicken","Κοτόπουλο με αλάτι και πιπέρι","椒盐鸡块"], tags:["s"]},
+  {group:"special", code:"D", name:["Chicken Chow Mein","Τσάο μέιν με κοτόπουλο","鸡肉炒面"], tags:[]},
+  {group:"special", code:"E", name:["Cha-Siu Roast Pork","Ψητό χοιρινό «Τσα Σιού»","广式叉烧"], tags:[], description:["Cantonese-style roast pork with a sweet, savoury glaze.","Καντονέζικο ψητό χοιρινό με γλυκοαλμυρό γλάσο.","外层裹有咸甜蜜汁的广式烤叉烧。"]},
   // Sushi
-  {group:"sushi", code:"", name:["Shake Sashimi","Σασίμι σολομού"], tags:[], description:["Salmon.","Σολομός."]},
-  {group:"sushi", code:"", name:["Maguro Sashimi","Σασίμι τόνου"], tags:[], description:["Tuna.","Τόνος."]},
-  {group:"sushi", code:"", name:["Ebi Sashimi","Σασίμι γαρίδας"], tags:[], description:["Prawn.","Γαρίδα."]},
-  {group:"sushi", code:"", name:["Chef’s Choice Sashimi","Σασίμι επιλογής του σεφ"], tags:[], description:["Assorted fresh sliced fish chosen by the chef.","Ποικιλία από φρέσκα φιλέτα ψαριού επιλογής του σεφ."]},
-  {group:"sushi", code:"", name:["Nigiri","Νιγκίρι"], tags:[], description:["Shake (salmon), Maguro (tuna) or Ebi (prawn).","Σολομός, τόνος ή γαρίδα."]},
-  {group:"sushi", code:"", name:["Avocado Maki","Μάκι με αβοκάντο"], tags:[]},
-  {group:"sushi", code:"", name:["Tuna Maki","Μάκι με τόνο"], tags:[]},
-  {group:"sushi", code:"", name:["Salmon Maki","Μάκι με σολομό"], tags:[]},
-  {group:"sushi", code:"", name:["Philadelphia Roll","Ρολό Φιλαδέλφεια"], tags:[], description:["Sushi roll with salmon and cream cheese.","Ρολό σούσι με σολομό και τυρί κρέμα."]},
-  {group:"sushi", code:"", name:["Royal Maki","Ρόγιαλ μάκι"], tags:[], description:["House speciality sushi roll with mixed fillings.","Σπεσιαλιτέ ρολό σούσι του καταστήματος με ανάμεικτη γέμιση."]},
-  {group:"sushi", code:"", name:["Fried California Roll","Τηγανητό ρολό Καλιφόρνια"], tags:[], description:["Crisp fried sushi roll with crab, avocado and cucumber.","Τραγανό τηγανητό ρολό σούσι με καβούρι, αβοκάντο και αγγούρι."]},
-  {group:"sushi", code:"", name:["California Roll","Ρολό Καλιφόρνια"], tags:[], description:["Classic sushi roll with crab, avocado and cucumber.","Κλασικό ρολό σούσι με καβούρι, αβοκάντο και αγγούρι."]},
-  {group:"sushi", code:"", name:["Chicken Roll","Ρολό με κοτόπουλο"], tags:[]},
-  {group:"sushi", code:"", name:["Duck Roll","Ρολό με πάπια"], tags:[]},
+  {group:"sushi", code:"", name:["Shake Sashimi","Σασίμι σολομού","三文鱼刺身"], tags:[], description:["Salmon.","Σολομός.","新鲜三文鱼。"]},
+  {group:"sushi", code:"", name:["Maguro Sashimi","Σασίμι τόνου","金枪鱼刺身"], tags:[], description:["Tuna.","Τόνος.","新鲜金枪鱼。"]},
+  {group:"sushi", code:"", name:["Ebi Sashimi","Σασίμι γαρίδας","鲜虾刺身"], tags:[], description:["Prawn.","Γαρίδα.","鲜嫩大虾。"]},
+  {group:"sushi", code:"", name:["Chef’s Choice Sashimi","Σασίμι επιλογής του σεφ","主厨精选刺身"], tags:[], description:["Assorted fresh sliced fish chosen by the chef.","Ποικιλία από φρέσκα φιλέτα ψαριού επιλογής του σεφ.","主厨当日精选的新鲜刺身拼盘。"]},
+  {group:"sushi", code:"", name:["Nigiri","Νιγκίρι","握寿司"], tags:[], description:["Shake (salmon), Maguro (tuna) or Ebi (prawn).","Σολομός, τόνος ή γαρίδα.","可选三文鱼、金枪鱼或鲜虾。"]},
+  {group:"sushi", code:"", name:["Avocado Maki","Μάκι με αβοκάντο","牛油果细卷"], tags:[]},
+  {group:"sushi", code:"", name:["Tuna Maki","Μάκι με τόνο","金枪鱼细卷"], tags:[]},
+  {group:"sushi", code:"", name:["Salmon Maki","Μάκι με σολομό","三文鱼细卷"], tags:[]},
+  {group:"sushi", code:"", name:["Philadelphia Roll","Ρολό Φιλαδέλφεια","费城卷"], tags:[], description:["Sushi roll with salmon and cream cheese.","Ρολό σούσι με σολομό και τυρί κρέμα.","三文鱼配奶油奶酪寿司卷。"]},
+  {group:"sushi", code:"", name:["Royal Maki","Ρόγιαλ μάκι","皇家寿司卷"], tags:[], description:["House speciality sushi roll with mixed fillings.","Σπεσιαλιτέ ρολό σούσι του καταστήματος με ανάμεικτη γέμιση.","餐厅招牌特色综合馅料寿司卷。"]},
+  {group:"sushi", code:"", name:["Fried California Roll","Τηγανητό ρολό Καλιφόρνια","脆炸加州卷"], tags:[], description:["Crisp fried sushi roll with crab, avocado and cucumber.","Τραγανό τηγανητό ρολό σούσι με καβούρι, αβοκάντο και αγγούρι.","蟹肉、牛油果与黄瓜馅香脆油炸寿司卷。"]},
+  {group:"sushi", code:"", name:["California Roll","Ρολό Καλιφόρνια","加州卷"], tags:[], description:["Classic sushi roll with crab, avocado and cucumber.","Κλασικό ρολό σούσι με καβούρι, αβοκάντο και αγγούρι.","蟹肉、牛油果与黄瓜经典寿司卷。"]},
+  {group:"sushi", code:"", name:["Chicken Roll","Ρολό με κοτόπουλο","鸡肉寿司卷"], tags:[]},
+  {group:"sushi", code:"", name:["Duck Roll","Ρολό με πάπια","鸭肉寿司卷"], tags:[]},
   // Desserts
-  {group:"desserts", code:"", name:["Lychees","Λίτσι"], tags:[], description:["Sweet, fragrant Asian fruit served chilled.","Γλυκό, αρωματικό ασιατικό φρούτο που σερβίρεται δροσερό."]},
-  {group:"desserts", code:"", name:["Fresh Seasonal Fruit","Φρέσκα φρούτα εποχής"], tags:[]},
-  {group:"desserts", code:"", name:["Cream Chocolate Cake","Κέικ σοκολάτας με κρέμα"], tags:[]},
-  {group:"desserts", code:"", name:["Apple Pie with Ice Cream","Μηλόπιτα με παγωτό"], tags:[]},
-  {group:"desserts", code:"", name:["Fried Ice Cream","Τηγανητό παγωτό"], tags:[], description:["Ice cream in a crisp, warm golden coating.","Παγωτό σε τραγανή, ζεστή χρυσαφένια κρούστα."]},
-  {group:"desserts", code:"", name:["Banana Split","Μπανάνα σπλιτ"], tags:[]},
+  {group:"desserts", code:"", name:["Lychees","Λίτσι","冰镇荔枝"], tags:[], description:["Sweet, fragrant Asian fruit served chilled.","Γλυκό, αρωματικό ασιατικό φρούτο που σερβίρεται δροσερό.","清甜爽口的冰镇荔枝。"]},
+  {group:"desserts", code:"", name:["Fresh Seasonal Fruit","Φρέσκα φρούτα εποχής","时令鲜果"], tags:[]},
+  {group:"desserts", code:"", name:["Cream Chocolate Cake","Κέικ σοκολάτας με κρέμα","奶油巧克力蛋糕"], tags:[]},
+  {group:"desserts", code:"", name:["Apple Pie with Ice Cream","Μηλόπιτα με παγωτό","苹果派配冰淇淋"], tags:[]},
+  {group:"desserts", code:"", name:["Fried Ice Cream","Τηγανητό παγωτό","炸冰淇淋"], tags:[], description:["Ice cream in a crisp, warm golden coating.","Παγωτό σε τραγανή, ζεστή χρυσαφένια κρούστα.","外皮温热酥脆、内里冰凉绵密的炸冰淇淋。"]},
+  {group:"desserts", code:"", name:["Banana Split","Μπανάνα σπλιτ","香蕉船"], tags:[]},
   // Ice Cream
-  {group:"icecream", code:"", name:["Vanilla","Βανίλια"], tags:[]},
-  {group:"icecream", code:"", name:["Chocolate","Σοκολάτα"], tags:[]},
-  {group:"icecream", code:"", name:["Strawberry","Φράουλα"], tags:[]},
-  {group:"icecream", code:"", name:["Cream and Cookie","Κρέμα με μπισκότο"], tags:[]},
+  {group:"icecream", code:"", name:["Vanilla","Βανίλια","香草冰淇淋"], tags:[]},
+  {group:"icecream", code:"", name:["Chocolate","Σοκολάτα","巧克力冰淇淋"], tags:[]},
+  {group:"icecream", code:"", name:["Strawberry","Φράουλα","草莓冰淇淋"], tags:[]},
+  {group:"icecream", code:"", name:["Cream and Cookie","Κρέμα με μπισκότο","曲奇奶油冰淇淋"], tags:[]},
   // Extras
-  {group:"extras", code:"", name:["Syrups or Nuts","Σιρόπια ή ξηροί καρποί"], tags:[]},
-  {group:"extras", code:"", name:["Whipped Cream","Σαντιγί"], tags:[]},
+  {group:"extras", code:"", name:["Syrups or Nuts","Σιρόπια ή ξηροί καρποί","糖浆或坚果"], tags:[]},
+  {group:"extras", code:"", name:["Whipped Cream","Σαντιγί","鲜奶油"], tags:[]},
 ];
 const groups = {
-  all:["All","Όλα"],
-  starters:["Starters","Ορεκτικά"],
-  soups:["Soups","Σούπες"],
-  veg:["Vegetable Dishes","Πιάτα λαχανικών"],
-  chicken:["Chicken","Κοτόπουλο"],
-  duck:["Duck","Πάπια"],
-  beef:["Beef","Μοσχάρι"],
-  pork:["Pork","Χοιρινό"],
-  satay:["Sizzling Satay","Σίζλινγκ σατέ"],
-  sauces:["Sauces","Σάλτσες"],
-  fish:["Squid & Fish","Καλαμάρι & ψάρι"],
-  crab:["Crab","Καβούρι"],
-  prawns:["King Prawns","Γαρίδες Κινγκ"],
-  rice:["Rice","Ρύζι"],
-  chips:["Chips","Τηγανητές πατάτες"],
-  noodles:["Noodles","Νουντλς"],
-  kids:["Kids’ Menu","Παιδικό μενού"],
-  special:["Special Menu","Ειδικό μενού"],
-  sushi:["Sushi","Σούσι"],
-  desserts:["Desserts","Επιδόρπια"],
-  icecream:["Ice Cream","Παγωτό"],
-  extras:["Extras","Επιπλέον"],
+  all:["All","Όλα","全部"],
+  starters:["Starters","Ορεκτικά","开胃菜"],
+  soups:["Soups","Σούπες","汤品"],
+  veg:["Vegetable Dishes","Πιάτα λαχανικών","蔬菜"],
+  chicken:["Chicken","Κοτόπουλο","鸡肉"],
+  duck:["Duck","Πάπια","鸭肉"],
+  beef:["Beef","Μοσχάρι","牛肉"],
+  pork:["Pork","Χοιρινό","猪肉"],
+  satay:["Sizzling Satay","Σίζλινγκ σατέ","铁板沙嗲"],
+  sauces:["Sauces","Σάλτσες","酱料"],
+  fish:["Squid & Fish","Καλαμάρι & ψάρι","鱿鱼与鱼类"],
+  crab:["Crab","Καβούρι","螃蟹"],
+  prawns:["King Prawns","Γαρίδες Κινγκ","大虾"],
+  rice:["Rice","Ρύζι","米饭"],
+  chips:["Chips","Τηγανητές πατάτες","薯条"],
+  noodles:["Noodles","Νουντλς","面食"],
+  kids:["Kids’ Menu","Παιδικό μενού","儿童餐"],
+  special:["Special Menu","Ειδικό μενού","特色套餐"],
+  sushi:["Sushi","Σούσι","寿司"],
+  desserts:["Desserts","Επιδόρπια","甜点"],
+  icecream:["Ice Cream","Παγωτό","冰淇淋"],
+  extras:["Extras","Επιπλέον","配料"],
 };
 const chineseTitles = {
   starters:"開胃菜", soups:"湯品", veg:"蔬菜", chicken:"雞肉", duck:"鴨肉", beef:"牛肉", pork:"豬肉",
@@ -275,24 +289,29 @@ const chineseTitles = {
 };
 const groupNotes = {
   satay:["Served on a sizzling plate with vegetables and rich satay sauce.",
-         "Σερβίρονται σε καυτή πλάκα με λαχανικά και πλούσια σάλτσα σατέ."],
+         "Σερβίρονται σε καυτή πλάκα με λαχανικά και πλούσια σάλτσα σατέ.",
+         "铁板热气腾腾端上桌，配时蔬与浓郁沙嗲酱。"],
   noodles:["Chow Mein dishes are stir-fried noodles tossed with vegetables and savoury sauce.",
-           "Τα πιάτα Τσάο Μέιν είναι τηγανητά νουντλς στο γουόκ με λαχανικά και αλμυρή σάλτσα."],
+           "Τα πιάτα Τσάο Μέιν είναι τηγανητά νουντλς στο γουόκ με λαχανικά και αλμυρή σάλτσα.",
+           "炒面均搭配时蔬与鲜香酱汁大火现炒。"],
   kids:["Served with egg fried rice or chips, plus ice cream for dessert.",
-        "Σερβίρεται με τηγανητό ρύζι με αυγό ή πατάτες και παγωτό για επιδόρπιο."],
+        "Σερβίρεται με τηγανητό ρύζι με αυγό ή πατάτες και παγωτό για επιδόρπιο.",
+        "附配蛋炒饭或薯条，并赠送冰淇淋一份。"],
   special:["Each main comes with steamed rice, fried rice or noodles.",
-           "Κάθε κυρίως πιάτο συνοδεύεται από ρύζι ατμού, τηγανητό ρύζι ή νουντλς."]
+           "Κάθε κυρίως πιάτο συνοδεύεται από ρύζι ατμού, τηγανητό ρύζι ή νουντλς.",
+           "每份主菜均配白米饭、炒饭或炒面任选其一。"]
 };
 const restaurant = {
   facebook: "https://www.facebook.com/cctsilivi",
   tripadvisor: "https://www.tripadvisor.co.uk/Restaurant_Review-g775851-d7249867-Reviews-Courser_Chinese_Restaurant-Tsilivi_Planos_Zakynthos_Ionian_Islands.html",
   phone: "+30 2695 301174",
   maps: "https://www.google.com/maps/search/?api=1&query=Courser+Chinese+Restaurant+Tsilivi+Zakynthos+Greece",
-  hours: ["Closed for the season", "Κλειστά για τη σεζόν"],
+  hours: ["Closed for the season", "Κλειστά για τη σεζόν", "季节性歇业中"],
   seasonNote: ["We open for six months each year. Follow us on Facebook for reopening dates and hours.",
-               "Λειτουργούμε έξι μήνες τον χρόνο. Ακολουθήστε μας στο Facebook για την ημερομηνία έναρξης και το ωράριο."]
+               "Λειτουργούμε έξι μήνες τον χρόνο. Ακολουθήστε μας στο Facebook για την ημερομηνία έναρξης και το ωράριο.",
+               "我们每年营业六个月，欢迎关注我们的 Facebook 获取开季日期与营业时间。"]
 };
-const diets = {v:["Vegetarian","Χορτοφαγικό"], vg:["Vegan","Vegan"], s:["Spicy","Καυτερό"], gf:["Gluten-Free","Χωρίς γλουτένη"]};
+const diets = {v:["Vegetarian","Χορτοφαγικό","素食"], vg:["Vegan","Vegan","纯素"], s:["Spicy","Καυτερό","微辣 / 辣"], gf:["Gluten-Free","Χωρίς γλουτένη","无麸质"]};
 </script>
 <style>
 :root{
@@ -319,6 +338,8 @@ svg{display:block;flex-shrink:0}
 h1,h2,h3,p{margin:0}
 h1,h2{font:400 clamp(36px,4vw,58px)/1.2 var(--script)}
 :lang(el) h2{font:bold clamp(28px,3vw,44px)/1.22 Georgia,serif}
+:lang(zh-Hans) h2{font:700 clamp(28px,3vw,44px)/1.25 "Noto Serif SC","Songti SC","PingFang SC","Microsoft YaHei",serif}
+:lang(zh-Hans) body{font-family:Montserrat,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}
 .wrap{width:min(1170px,90%);margin:auto}
 header{height:var(--head);background:var(--cream);position:sticky;top:0;z-index:10;border-bottom:1px solid #a2444255}
 .bar,.brand,nav,.tools,.lang,.status,.actions,.btn,.location,.heading,.filters,.chip,.scrollbar,.social,.footer-content,.footlinks{display:flex;align-items:center}
@@ -409,7 +430,9 @@ h1 span{display:block;color:var(--red);font-size:1.53em;line-height:1.13;padding
 .menu-art{width:min(95%,230px);margin:auto;height:auto;overflow:visible;stroke:#692822;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;fill:none}
 .group-heading h3{font:400 clamp(28px,2.7vw,41px)/1.2 var(--script);text-wrap:balance;overflow-wrap:anywhere;margin:6px 0 9px}
 :lang(el) .group-heading h3{font:700 clamp(23px,2.25vw,32px)/1.2 Georgia,serif}
+:lang(zh-Hans) .group-heading h3{font:700 clamp(24px,2.3vw,34px)/1.25 "Noto Serif SC","Songti SC","PingFang SC","Microsoft YaHei",serif}
 .chinese{display:flex;align-items:center;justify-content:center;gap:10px;font:600 19px/1.45 'Noto Serif TC',serif;color:var(--red);letter-spacing:.14em}
+.chinese[lang=en]{font:600 13px/1.45 var(--sans);letter-spacing:.12em;text-transform:uppercase}
 .chinese:before,.chinese:after{content:"";height:1px;width:26px;background:#d5846a}
 .group-list{border-left:1px solid var(--line);padding:0 clamp(22px,3.3vw,56px);margin-block:20px;align-self:stretch;display:flex;flex-direction:column;justify-content:center}
 .dish{padding:15px 0}
@@ -605,6 +628,7 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
  .group-heading{position:static;display:flex;justify-content:space-between;align-items:center;gap:8px;text-align:left;padding:6px 0 10px 2px}
  .group-heading h3{font-size:clamp(26px,7vw,34px);margin:0 0 6px}
  :lang(el) .group-heading h3{font-size:clamp(20px,5.5vw,27px)}
+ :lang(zh-Hans) .group-heading h3{font-size:clamp(22px,5.8vw,28px)}
  .chinese{font-size:16px;justify-content:flex-start;gap:7px}
  .chinese:before{display:none}
  .menu-art{order:1;width:min(38%,138px);margin:0}
@@ -640,8 +664,9 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
 }
 @media(max-width:365px){
  .letters{width:104px}.letters small{font-size:7px;letter-spacing:1px}.brand{gap:4px}.brand .mark{width:43px}
+ .lang button{min-width:27px;font-size:12px}
  .search input{font-size:14px}.location{font-size:9px}.footlinks{gap:12px}
- :lang(el) .heading h2{font-size:23px}
+ :lang(el) .heading h2,:lang(zh-Hans) .heading h2{font-size:23px}
 }
 @media(prefers-reduced-motion:reduce){
  :root{scroll-behavior:auto}*{transition:none!important}
@@ -651,7 +676,7 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
 <style>@font-face{font-family:'Noto Serif TC';font-weight:600;font-display:swap;src:url(data:font/ttf;base64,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) format('truetype')}</style>
 </head>
 <body id="top">
-<a class="skip sr" href="#menu" data-el="Μετάβαση στο μενού">Skip to menu</a>
+<a class="skip sr" href="#menu" data-el="Μετάβαση στο μενού" data-zh="跳转到菜单">Skip to menu</a>
 <svg class="library" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs>
 <!-- Vector rendering of the supplied Courser lettering and qilin. -->
@@ -1069,16 +1094,17 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
    <span class="letters"><svg viewBox="0 0 484 81" aria-hidden="true"><use href="#wordmark"/></svg><small>Chinese Restaurant</small></span>
   </a>
   <nav id="nav" aria-label="Main">
-   <a href="#menu" data-el="Μενού">Menu</a>
-   <a href="#story" data-el="Η ιστορία μας">Our Story</a>
-   <a href="#reviews" data-el="Κριτικές">Reviews</a>
-   <a href="#visit" data-el="Επικοινωνία">Visit &amp; Socials</a>
+   <a href="#menu" data-el="Μενού" data-zh="菜单">Menu</a>
+   <a href="#story" data-el="Η ιστορία μας" data-zh="我们的故事">Our Story</a>
+   <a href="#reviews" data-el="Κριτικές" data-zh="宾客评价">Reviews</a>
+   <a href="#visit" data-el="Επικοινωνία" data-zh="到店与联系">Visit &amp; Socials</a>
   </nav>
   <div class="tools">
    <span class="status"></span>
-   <div class="lang" role="group" aria-label="Language / Γλώσσα">
+   <div class="lang" role="group" aria-label="Language / Γλώσσα / 语言">
     <button lang="en" aria-label="English" aria-pressed="true">EN</button><span aria-hidden="true">/</span>
-    <button lang="el" aria-label="Ελληνικά" aria-pressed="false">ΕΛ</button>
+    <button lang="el" aria-label="Ελληνικά" aria-pressed="false">ΕΛ</button><span aria-hidden="true">/</span>
+    <button lang="zh-Hans" aria-label="中文" aria-pressed="false">中文</button>
    </div>
    <button class="hamburger" aria-controls="nav" aria-label="Navigation" aria-expanded="false"><svg class="icon"><use href="#hamburger"/></svg></button>
   </div>
@@ -1139,12 +1165,12 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
   <svg class="lights left" viewBox="0 0 360 295"><use href="#hanging"/></svg>
   <svg class="lights right" viewBox="0 0 360 295"><use href="#hanging"/></svg>
  </div>
- <div class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span data-el="Τσιλιβί, Ζάκυνθος">Tsilivi, Zakynthos</span></div>
+ <div class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span data-el="Τσιλιβί, Ζάκυνθος" data-zh="希腊扎金索斯 · 蒂锡利维">Tsilivi, Zakynthos</span></div>
  <h1><span>Courser</span> Chinese Restaurant</h1>
- <p class="tagline" data-el="Αυθεντική κινεζική κουζίνα από την οικογένειά μας στο Τσιλιβί της Ζακύνθου.">Authentic Chinese food, freshly prepared by our family in Tsilivi, Zakynthos.</p>
+ <p class="tagline" data-el="Αυθεντική κινεζική κουζίνα από την οικογένειά μας στο Τσιλιβί της Ζακύνθου." data-zh="扎金索斯蒂锡利维家族中餐厅，为您新鲜现做地道中餐。">Authentic Chinese food, freshly prepared by our family in Tsilivi, Zakynthos.</p>
  <div class="actions">
-  <a class="btn primary" href="#menu"><svg class="icon bowl" aria-hidden="true"><use href="#bowl"/></svg><span data-el="Δείτε το μενού">View Menu</span></a>
-  <a class="btn secondary" href="#visit"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg><span data-el="Κράτηση με μήνυμα">Book via Social Media</span></a>
+  <a class="btn primary" href="#menu"><svg class="icon bowl" aria-hidden="true"><use href="#bowl"/></svg><span data-el="Δείτε το μενού" data-zh="浏览菜单">View Menu</span></a>
+  <a class="btn secondary" href="#visit"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg><span data-el="Κράτηση με μήνυμα" data-zh="社交平台预订">Book via Social Media</span></a>
  </div>
  <div class="status"></div>
 </section>
@@ -1153,12 +1179,12 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
  <div class="wrap">
   <div class="heading">
    <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
-   <h2 id="menu-title" data-el="Το μενού μας">Our Menu</h2>
+   <h2 id="menu-title" data-el="Το μενού μας" data-zh="餐厅菜单">Our Menu</h2>
    <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
   </div>
   <p class="takeaway-banner">
    <svg class="icon" aria-hidden="true"><use href="#bag"/></svg>
-   <span><strong data-el="Διαθέσιμο και σε πακέτο (takeaway)">Takeaway available</strong><span aria-hidden="true"> · </span><span data-el="Απολαύστε τα πιάτα μας στον χώρο μας ή παραγγείλτε για παραλαβή.">Dine in with us or order for collection.</span></span>
+   <span><strong data-el="Διαθέσιμο και σε πακέτο (takeaway)" data-zh="支持外带打包">Takeaway available</strong><span aria-hidden="true"> · </span><span data-el="Απολαύστε τα πιάτα μας στον χώρο μας ή παραγγείλτε για παραλαβή." data-zh="欢迎堂食，也可点餐打包自取。">Dine in with us or order for collection.</span></span>
   </p>
   <div class="scrollbar">
    <button class="prev arrow" aria-label="Previous categories" hidden><svg class="icon"><use href="#chevron"/></svg></button>
@@ -1176,10 +1202,10 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
     <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
    </label>
   </div>
-  <p class="notice" data-el="Για αλλεργίες και διατροφικές ανάγκες, ρωτήστε μας πριν παραγγείλετε. Πείτε μας πόσο καυτερό θέλετε το πιάτο σας.">Please ask us about allergies and dietary needs before ordering. Let us know how spicy you like your food.</p>
+  <p class="notice" data-el="Για αλλεργίες και διατροφικές ανάγκες, ρωτήστε μας πριν παραγγείλετε. Πείτε μας πόσο καυτερό θέλετε το πιάτο σας." data-zh="如有食物过敏或特殊饮食需求，请在点餐前告知我们；您也可以按个人口味调整辣度。">Please ask us about allergies and dietary needs before ordering. Let us know how spicy you like your food.</p>
   <div class="results">
    <p role="status" id="count"></p>
-   <button class="reset" hidden data-el="Καθαρισμός φίλτρων">Clear filters</button>
+   <button class="reset" hidden data-el="Καθαρισμός φίλτρων" data-zh="清除筛选">Clear filters</button>
   </div>
   <div id="dishes"></div>
   <noscript>Enable JavaScript to search our menu. <a href="https://www.facebook.com/cctsilivi">Message us on Facebook</a> for details.</noscript>
@@ -1189,9 +1215,9 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
  <svg class="lights left" viewBox="0 0 360 295" aria-hidden="true"><use href="#hanging"/></svg>
  <svg class="lights right" viewBox="0 0 360 295" aria-hidden="true"><use href="#hanging"/></svg>
  <svg class="mark" style="--cutout:var(--red)" aria-hidden="true"><use href="#qilin"/></svg>
- <h2 id="story-title" data-el="Η ιστορία μας">Our Story</h2>
- <div class="story-since" data-el="Από το 1993">Since 1993</div>
- <p data-el="Οικογενειακή επιχείρηση στη Ζάκυνθο από το 1993, στο Courser μαγειρεύουμε όπως στο σπίτι μας. Ετοιμάζουμε κάθε πιάτο τη στιγμή που το παραγγέλνετε και το φέρνουμε στη μέση του τραπεζιού για να το μοιραστείτε. Είτε μένετε στο Τσιλιβί είτε περνάτε εδώ τις διακοπές σας, η οικογένειά μας θα χαρεί να σας υποδεχτεί.">Family-run in Zakynthos since 1993, at Courser we cook the way we eat at home. We prepare each dish fresh and bring it to the middle of the table for everyone to share. Whether you live here in Tsilivi or you’ve just arrived on the island, our family would love to welcome you for dinner.</p>
+ <h2 id="story-title" data-el="Η ιστορία μας" data-zh="我们的故事">Our Story</h2>
+ <div class="story-since" data-el="Από το 1993" data-zh="始于 1993 年">Since 1993</div>
+ <p data-el="Οικογενειακή επιχείρηση στη Ζάκυνθο από το 1993, στο Courser μαγειρεύουμε όπως στο σπίτι μας. Ετοιμάζουμε κάθε πιάτο τη στιγμή που το παραγγέλνετε και το φέρνουμε στη μέση του τραπεζιού για να το μοιραστείτε. Είτε μένετε στο Τσιλιβί είτε περνάτε εδώ τις διακοπές σας, η οικογένειά μας θα χαρεί να σας υποδεχτεί." data-zh="自 1993 年起扎根扎金索斯的家族中餐厅——瑞麟阁（Courser），我们像在家里一样用心烹制每一道菜。所有菜品均新鲜现做，端上餐桌供家人朋友共享。无论您居住在蒂锡利维，还是刚踏上这座海岛度假，我们一家都热忱欢迎您的到来。">Family-run in Zakynthos since 1993, at Courser we cook the way we eat at home. We prepare each dish fresh and bring it to the middle of the table for everyone to share. Whether you live here in Tsilivi or you’ve just arrived on the island, our family would love to welcome you for dinner.</p>
  <div class="story-gallery" role="region" aria-roledescription="carousel" hidden>
   <div class="story-stage" tabindex="0">
    <div class="story-track"></div>
@@ -1205,10 +1231,10 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
 <section id="reviews" class="reviews wrap" aria-labelledby="reviews-title">
  <div class="heading">
   <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
-  <h2 id="reviews-title" data-el="Κριτικές πελατών">Guest Reviews</h2>
+  <h2 id="reviews-title" data-el="Κριτικές πελατών" data-zh="宾客评价">Guest Reviews</h2>
   <svg class="ornament" aria-hidden="true"><use href="#ornament"/></svg>
  </div>
- <p class="review-intro" data-el="Επιλεγμένα αποσπάσματα από κριτικές πέντε αστέρων, με τις πιο πρόσφατες πρώτα.">Selected five-star reviews, newest first.</p>
+ <p class="review-intro" data-el="Επιλεγμένα αποσπάσματα από κριτικές πέντε αστέρων, με τις πιο πρόσφατες πρώτα." data-zh="精选五星好评，按最新时间排序。">Selected five-star reviews, newest first.</p>
  <div id="review-list" class="grid"></div>
  <template id="review-template">
   <figure class="review-card">
@@ -1224,41 +1250,41 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
   </figure>
  </template>
  <button class="review-toggle" aria-controls="review-list" aria-expanded="false">
-  <span class="show-reviews" data-el="Περισσότερες κριτικές">Show more reviews</span>
-  <span class="hide-reviews" data-el="Λιγότερες κριτικές">Show fewer reviews</span>
+  <span class="show-reviews" data-el="Περισσότερες κριτικές" data-zh="查看更多评价">Show more reviews</span>
+  <span class="hide-reviews" data-el="Λιγότερες κριτικές" data-zh="收起部分评价">Show fewer reviews</span>
   <svg class="icon" aria-hidden="true"><use href="#chevron"/></svg>
  </button>
  <div class="review-links">
-  <a class="btn secondary" href="https://www.google.com/maps/place/@37.809336,20.872417,17z/data=!4m10!3m9!1s0x136746441988457d:0x321cd3c0cc5096c5!5m2!4m1!1i2!8m2!3d37.809336!4d20.872417!9m1!1b1" target="_blank" rel="noopener noreferrer"><span data-el="Όλες οι κριτικές στο Google">All Google reviews</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
-  <a class="btn secondary" href="https://www.tripadvisor.co.uk/Restaurant_Review-g775851-d7249867-Reviews-Courser_Chinese_Restaurant-Tsilivi_Planos_Zakynthos_Ionian_Islands.html#REVIEWS" target="_blank" rel="noopener noreferrer"><span data-el="Όλες οι κριτικές στο Tripadvisor">All Tripadvisor reviews</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+  <a class="btn secondary" href="https://www.google.com/maps/place/@37.809336,20.872417,17z/data=!4m10!3m9!1s0x136746441988457d:0x321cd3c0cc5096c5!5m2!4m1!1i2!8m2!3d37.809336!4d20.872417!9m1!1b1" target="_blank" rel="noopener noreferrer"><span data-el="Όλες οι κριτικές στο Google" data-zh="查看全部 Google 评价">All Google reviews</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+  <a class="btn secondary" href="https://www.tripadvisor.co.uk/Restaurant_Review-g775851-d7249867-Reviews-Courser_Chinese_Restaurant-Tsilivi_Planos_Zakynthos_Ionian_Islands.html#REVIEWS" target="_blank" rel="noopener noreferrer"><span data-el="Όλες οι κριτικές στο Tripadvisor" data-zh="查看全部 Tripadvisor 评价">All Tripadvisor reviews</span><svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
  </div>
 </section>
 <section id="visit" class="visit wrap" aria-labelledby="visit-title">
  <div>
-  <h2 id="visit-title" data-el="Κρατήσεις και επικοινωνία">Book a Table or Message Us</h2>
-  <p data-el="Για κρατήσεις ή ερωτήσεις για την επόμενη επίσκεψή σας, στείλτε μας μήνυμα στο Facebook. Γράψτε μας την ημερομηνία, την ώρα και τον αριθμό ατόμων και περιμένετε την επιβεβαίωσή μας.">Planning a visit? Message us on Facebook with your preferred date, time and number of guests. We’ll reply to confirm availability or answer any questions.</p>
+  <h2 id="visit-title" data-el="Κρατήσεις και επικοινωνία" data-zh="预订餐位与联系我们">Book a Table or Message Us</h2>
+  <p data-el="Για κρατήσεις ή ερωτήσεις για την επόμενη επίσκεψή σας, στείλτε μας μήνυμα στο Facebook. Γράψτε μας την ημερομηνία, την ώρα και τον αριθμό ατόμων και περιμένετε την επιβεβαίωσή μας." data-zh="计划前来用餐？欢迎在 Facebook 给我们发私信，告知您的日期、时间与用餐人数，我们会及时回复确认餐位或解答您的任何问题。">Planning a visit? Message us on Facebook with your preferred date, time and number of guests. We’ll reply to confirm availability or answer any questions.</p>
   <a class="social" data-link="facebook" target="_blank" rel="noopener noreferrer">
    <span class="round"><svg class="icon" aria-hidden="true"><use href="#facebook"/></svg></span>
    <span>Facebook <small>@cctsilivi</small></span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
   </a>
   <a class="social" data-link="tripadvisor" target="_blank" rel="noopener noreferrer">
    <span class="round"><svg class="icon" aria-hidden="true"><use href="#tripadvisor"/></svg></span>
-   <span>Tripadvisor <small data-el="Κριτικές &amp; φωτογραφίες">Reviews &amp; photos</small></span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+   <span>Tripadvisor <small data-el="Κριτικές &amp; φωτογραφίες" data-zh="宾客评价与照片">Reviews &amp; photos</small></span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
   </a>
   <a class="social" data-link="phone">
    <span class="round"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg></span>
-   <span><span data-el="Τηλέφωνο">Call us</span><small class="number"></small></span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
+   <span><span data-el="Τηλέφωνο" data-zh="致电餐厅">Call us</span><small class="number"></small></span><svg class="icon" aria-hidden="true"><use href="#external"/></svg>
   </a>
  </div>
  <div class="find">
-  <h2 data-el="Βρείτε μας στο Τσιλιβί">Find Us in Tsilivi</h2>
-  <p data-el="Κοντά στην εκκλησία, Τσιλιβί (Πλάνος), Ζάκυνθος 291 00, Ελλάδα">Near the local church, Tsilivi (Planos), Zakynthos 291 00, Greece</p>
-  <h3 data-el="Ωράριο λειτουργίας">Opening Hours</h3>
+  <h2 data-el="Βρείτε μας στο Τσιλιβί" data-zh="餐厅位置">Find Us in Tsilivi</h2>
+  <p data-el="Κοντά στην εκκλησία, Τσιλιβί (Πλάνος), Ζάκυνθος 291 00, Ελλάδα" data-zh="希腊扎金索斯岛蒂锡利维（Planos）当地教堂附近，邮编 291 00">Near the local church, Tsilivi (Planos), Zakynthos 291 00, Greece</p>
+  <h3 data-el="Ωράριο λειτουργίας" data-zh="营业时间">Opening Hours</h3>
   <div class="status"></div>
   <p class="note"></p>
-  <h3 data-el="Πακέτο (Takeaway)">Takeaway</h3>
-  <p class="subnote" data-el="Διαθέσιμο για παραλαβή από το εστιατόριο κατά τις ώρες λειτουργίας. Καλέστε μας ή περάστε από τον χώρο μας για την παραγγελία σας.">Available for collection during opening hours. Call us or stop by the restaurant to place an order.</p>
-  <a class="btn primary" data-link="maps" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span data-el="Άνοιγμα στους Χάρτες Google">Open in Google Maps</span></a>
+  <h3 data-el="Πακέτο (Takeaway)" data-zh="外带打包">Takeaway</h3>
+  <p class="subnote" data-el="Διαθέσιμο για παραλαβή από το εστιατόριο κατά τις ώρες λειτουργίας. Καλέστε μας ή περάστε από τον χώρο μας για την παραγγελία σας." data-zh="营业时间内均可提供外带自取服务，欢迎致电或直接到店点餐。">Available for collection during opening hours. Call us or stop by the restaurant to place an order.</p>
+  <a class="btn primary" data-link="maps" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span data-el="Άνοιγμα στους Χάρτες Google" data-zh="在 Google 地图中打开">Open in Google Maps</span></a>
  </div>
 </section>
 </main>
@@ -1280,9 +1306,9 @@ footer :focus-visible,.story :focus-visible{outline-color:var(--cream)}
  </div>
 </footer>
 <div class="quick-actions" role="group" aria-label="Quick actions" hidden>
- <a data-link="phone"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span data-el="Κλήση">Call</span></a>
- <a data-link="maps" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span data-el="Οδηγίες">Directions</span></a>
- <a href="#visit"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg><span data-el="Κράτηση">Book a Table</span></a>
+ <a data-link="phone"><svg class="icon" aria-hidden="true"><use href="#phone"/></svg><span data-el="Κλήση" data-zh="致电">Call</span></a>
+ <a data-link="maps" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg><span data-el="Οδηγίες" data-zh="导航">Directions</span></a>
+ <a href="#visit"><svg class="icon" aria-hidden="true"><use href="#chat"/></svg><span data-el="Κράτηση" data-zh="预订餐位">Book a Table</span></a>
 </div>
 <script>
 const $ = selector => document.querySelector(selector);
@@ -1328,8 +1354,8 @@ function render(){
  $(".results").hidden=!filtered;
  $(".reset").hidden=!filtered;
  const n = matches.length;
- $("#count").textContent = n===0 ? tr(["No matching dishes. Try clearing filters.","Δεν βρέθηκαν πιάτα. Καθαρίστε τα φίλτρα."]) :
-   n+" "+(n===1 ? tr(["item","επιλογή"]) : tr(["items","επιλογές"]));
+ $("#count").textContent = n===0 ? tr(["No matching dishes. Try clearing filters.","Δεν βρέθηκαν πιάτα. Καθαρίστε τα φίλτρα.","未找到匹配的菜品，请尝试清除筛选条件。"]) :
+   n+" "+(n===1 ? tr(["item","επιλογή","道菜品"]) : tr(["items","επιλογές","道菜品"]));
  const results = document.createDocumentFragment();
  entryObserver.disconnect();
  for(const [key,title] of Object.entries(groups)){
@@ -1341,9 +1367,10 @@ function render(){
   section.setAttribute("aria-labelledby","title-"+key);
   grid.id="dishes-"+key;
   const headingRow=element("div",null,"group-heading");
-  const names=element("div"), headingText=element("h3",tr(title)), chinese=element("span",chineseTitles[key],"chinese");
+  const names=element("div"), headingText=element("h3",tr(title));
+  const chinese=element("span",language===2 ? title[0] : chineseTitles[key],"chinese");
   headingText.id="title-"+key;
-  chinese.lang="zh-Hant";
+  chinese.lang=language===2 ? "en" : "zh-Hant";
   names.append(headingText,chinese);
   headingRow.innerHTML='<svg class="menu-art" viewBox="0 0 220 146" aria-hidden="true"><use href="#menu-sun"/><use href="#art-'+key+'"/></svg>';
   headingRow.append(names);
@@ -1402,7 +1429,7 @@ function addExpansionControl(section,grid,key,title){
   const open=expandedGroups.has(key);
   for(const card of extra) card.hidden=!open;
   button.setAttribute("aria-expanded",String(open));
-  label.textContent=open ? tr(["Show less","Λιγότερα"]) : tr(["Show more","Περισσότερα"])+" ("+extra.length+")";
+  label.textContent=open ? tr(["Show less","Λιγότερα","收起"]) : tr(["Show more","Περισσότερα","展开更多"])+" ("+extra.length+")";
   button.setAttribute("aria-label",label.textContent+" · "+title);
  }
  button.onclick=()=>{
@@ -1522,9 +1549,9 @@ function goToStory(index){
 function renderStoryGallery(){
  storyGallery.hidden=!storyPhotos.length;
  if(!storyPhotos.length) return;
- storyGallery.setAttribute("aria-label",tr(["Restaurant photos","Φωτογραφίες του εστιατορίου"]));
- storyPrev.setAttribute("aria-label",tr(["Previous photo","Προηγούμενη φωτογραφία"]));
- storyNext.setAttribute("aria-label",tr(["Next photo","Επόμενη φωτογραφία"]));
+ storyGallery.setAttribute("aria-label",tr(["Restaurant photos","Φωτογραφίες του εστιατορίου","餐厅照片"]));
+ storyPrev.setAttribute("aria-label",tr(["Previous photo","Προηγούμενη φωτογραφία","上一张照片"]));
+ storyNext.setAttribute("aria-label",tr(["Next photo","Επόμενη φωτογραφία","下一张照片"]));
  const multi=storyPhotos.length>1;
  storyPrev.hidden=!multi;
  storyNext.hidden=!multi;
@@ -1555,7 +1582,7 @@ function renderStoryGallery(){
   storyDots.replaceChildren(dots);
  }
  $$(".story-slide img").forEach((img,i)=>img.alt=tr(storyPhotos[i].alt));
- $$(".story-dots button").forEach((btn,i)=>btn.setAttribute("aria-label",tr(["Photo","Φωτογραφία"])+" "+(i+1)));
+ $$(".story-dots button").forEach((btn,i)=>btn.setAttribute("aria-label",tr(["Photo","Φωτογραφία","照片"])+" "+(i+1)));
  syncStory();
 }
 storyPrev.onclick=()=>goToStory(storyIndex-1);
@@ -1584,21 +1611,22 @@ function renderReviews(){
   const date=new Date(review.date+"T00:00:00Z");
   return Number.isFinite(date.getTime()) && date.toISOString().slice(0,10)===review.date && date<=new Date();
  }).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,4);
- const dateFormat=new Intl.DateTimeFormat(language?"el-GR":"en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+ const locales=["en-GB","el-GR","zh-CN"];
+ const dateFormat=new Intl.DateTimeFormat(locales[language],{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
  const cards=document.createDocumentFragment();
  for(const review of selected){
   const card=$("#review-template").content.firstElementChild.cloneNode(true);
   const excerpt=card.querySelector("blockquote span"), link=card.querySelector("a"), date=card.querySelector("time");
-  card.querySelector(".review-stars").setAttribute("aria-label",tr(["5 out of 5 stars","5 από 5 αστέρια"]));
+  card.querySelector(".review-stars").setAttribute("aria-label",tr(["5 out of 5 stars","5 από 5 αστέρια","五星好评"]));
   card.querySelector("strong").textContent=review.author;
-  excerpt.textContent=tr([review.en,review.el]);
-  excerpt.lang=language && review.el?"el":"en";
+  excerpt.textContent=tr([review.en,review.el,review.zh]);
+  excerpt.lang=language===2 && review.zh?"zh-Hans":language===1 && review.el?"el":"en";
   date.dateTime=review.date;
   date.textContent=dateFormat.format(new Date(review.date+"T00:00:00Z"));
   const platform=review.source==="Tripadvisor"?1:0;
   link.querySelector("span").textContent=review.source;
   link.href=review.url?.startsWith("https://")?review.url:$$(".review-links a")[platform].href;
-  link.setAttribute("aria-label",tr(["Read review","Διαβάστε την κριτική"])+" · "+review.author+" · "+review.source);
+  link.setAttribute("aria-label",tr(["Read review","Διαβάστε την κριτική","阅读原文评价"])+" · "+review.author+" · "+review.source);
   cards.append(card);
  }
  $("#review-list").replaceChildren(cards);
@@ -1657,28 +1685,28 @@ $$("[data-link]").forEach(link=>{
 $$(".number").forEach(node=>node.textContent=restaurant.phone);
 function translate(index){
  language=index;
- document.documentElement.lang=language?"el":"en";
+ document.documentElement.lang=["en","el","zh-Hans"][language];
  $$(".lang button").forEach((btn,i)=>btn.setAttribute("aria-pressed",i===index));
  $$("[data-el]").forEach(node=>{
   if(!node.dataset.en) node.dataset.en=node.textContent;
-  node.textContent=tr([node.dataset.en,node.dataset.el]);
+  node.textContent=tr([node.dataset.en,node.dataset.el,node.dataset.zh]);
  });
  $$(".status").forEach(node=>node.textContent=tr(restaurant.hours));
  $(".note").textContent=tr(restaurant.seasonNote);
  renderStoryGallery();
  renderReviews();
- $(".prev").setAttribute("aria-label",tr(["Previous categories","Προηγούμενες κατηγορίες"]));
- $(".next").setAttribute("aria-label",tr(["More categories","Περισσότερες κατηγορίες"]));
- tabs.setAttribute("aria-label",tr(["Categories","Κατηγορίες"]));
- searchShortcut.setAttribute("aria-label",tr(["Search menu","Αναζήτηση στο μενού"]));
- $(".quick-actions").setAttribute("aria-label",tr(["Quick actions","Γρήγορες ενέργειες"]));
- picker.setAttribute("aria-label",tr(["Filter by category","Φιλτράρισμα ανά κατηγορία"]));
+ $(".prev").setAttribute("aria-label",tr(["Previous categories","Προηγούμενες κατηγορίες","上一组分类"]));
+ $(".next").setAttribute("aria-label",tr(["More categories","Περισσότερες κατηγορίες","更多分类"]));
+ tabs.setAttribute("aria-label",tr(["Categories","Κατηγορίες","菜品分类"]));
+ searchShortcut.setAttribute("aria-label",tr(["Search menu","Αναζήτηση στο μενού","搜索菜单"]));
+ $(".quick-actions").setAttribute("aria-label",tr(["Quick actions","Γρήγορες ενέργειες","快捷操作"]));
+ picker.setAttribute("aria-label",tr(["Filter by category","Φιλτράρισμα ανά κατηγορία","按分类筛选"]));
  for(const option of picker.options){
-  option.textContent=option.value==="all"?tr(["All categories","Όλες οι κατηγορίες"]):tr(groups[option.value]);
+  option.textContent=option.value==="all"?tr(["All categories","Όλες οι κατηγορίες","全部分类"]):tr(groups[option.value]);
  }
- $("#nav").setAttribute("aria-label",tr(["Main","Κύρια πλοήγηση"]));
- menuButton.setAttribute("aria-label",tr(["Navigation","Πλοήγηση"]));
- query.placeholder=tr(["Search dishes or ingredients","Αναζήτηση πιάτου ή υλικού"]);
+ $("#nav").setAttribute("aria-label",tr(["Main","Κύρια πλοήγηση","主导航"]));
+ menuButton.setAttribute("aria-label",tr(["Navigation","Πλοήγηση","导航菜单"]));
+ query.placeholder=tr(["Search dishes or ingredients","Αναζήτηση πιάτου ή υλικού","搜索菜名或食材"]);
  query.setAttribute("aria-label",query.placeholder);
  $$(".tabs button").forEach(button=>button.textContent=tr(groups[button.dataset.group]));
  $$(".chip").forEach(button=>button.querySelector("span").textContent=tr(diets[button.dataset.diet]));
