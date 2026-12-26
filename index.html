@@ -527,7 +527,7 @@
     }
 
     nav {
-      gap: clamp(24px, 3.2vw, 56px);
+      gap: clamp(18px, 2.3vw, 40px);
       font-size: 15px;
       font-weight: 600
     }
@@ -739,8 +739,30 @@
     .menu {
       --rail: 66px;
       --dock: 0px;
-      border-top: clamp(7px, .8vw, 16px) solid var(--red);
-      padding: 40px 0 68px
+      padding: 26px 0 68px;
+      border-bottom: 2px solid var(--line)
+    }
+
+    .menu-back {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--red);
+      padding: 6px 0;
+      margin-bottom: 6px
+    }
+
+    .menu-back svg {
+      transform: rotate(180deg);
+      width: 18px;
+      height: 18px
+    }
+
+    .menu-back:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px
     }
 
     .menu :is(.dish-group, .filters, .dish, .more, input, select, .chip, .reset) {
@@ -1686,7 +1708,7 @@
 
     @media(max-width:1100px) {
       nav {
-        gap: clamp(16px, 2.4vw, 25px);
+        gap: clamp(12px, 1.8vw, 20px);
         font-size: 14px
       }
 
@@ -3062,6 +3084,7 @@
           </svg><small>Chinese Restaurant</small></span>
       </a>
       <nav id="nav" aria-label="Main">
+        <a href="#top" data-el="Αρχική" data-zh="首页">Home</a>
         <a href="#menu" data-el="Μενού" data-zh="菜单">Menu</a>
         <a href="#story" data-el="Η ιστορία μας" data-zh="我们的故事">Our Story</a>
         <a href="#reviews" data-el="Κριτικές" data-zh="宾客评价">Reviews</a>
@@ -3081,298 +3104,310 @@
     </div>
   </header>
   <main>
-    <section class="hero">
-      <div class="hero-art" aria-hidden="true">
-        <svg class="scenery" viewBox="0 0 1440 570" preserveAspectRatio="none">
-          <circle fill="#ffbb65" cx="1184" cy="331" r="90" />
-          <g color="#ffca7c">
-            <g class="sky-left">
-              <use href="#cloud" transform="translate(260 157) scale(.85)" />
+    <section class="hero" data-view="home">
+        <div class="hero-art" aria-hidden="true">
+          <svg class="scenery" viewBox="0 0 1440 570" preserveAspectRatio="none">
+            <circle fill="#ffbb65" cx="1184" cy="331" r="90" />
+            <g color="#ffca7c">
+              <g class="sky-left">
+                <use href="#cloud" transform="translate(260 157) scale(.85)" />
+              </g>
+              <g class="sky-right">
+                <use href="#cloud" transform="translate(1165 139) scale(-.8 .8)" />
+              </g>
+              <use href="#cloud" transform="translate(62 303) scale(.6)" />
+              <use href="#cloud" transform="translate(1369 253) scale(-.74 .74)" />
             </g>
-            <g class="sky-right">
-              <use href="#cloud" transform="translate(1165 139) scale(-.8 .8)" />
+            <g fill="#a34a37">
+              <g class="sky-left">
+                <use href="#bird" transform="translate(298 280) rotate(-8) scale(.9)" />
+                <use href="#bird" transform="translate(356 255) rotate(10) scale(.57)" />
+                <use href="#bird" transform="translate(376 294) rotate(-18) scale(.42)" />
+              </g>
+              <g class="sky-right">
+                <use href="#bird" transform="translate(1087 236) rotate(-7) scale(.72)" />
+                <use href="#bird" transform="translate(1051 222) rotate(6) scale(.42)" />
+              </g>
             </g>
-            <use href="#cloud" transform="translate(62 303) scale(.6)" />
-            <use href="#cloud" transform="translate(1369 253) scale(-.74 .74)" />
-          </g>
-          <g fill="#a34a37">
-            <g class="sky-left">
-              <use href="#bird" transform="translate(298 280) rotate(-8) scale(.9)" />
-              <use href="#bird" transform="translate(356 255) rotate(10) scale(.57)" />
-              <use href="#bird" transform="translate(376 294) rotate(-18) scale(.42)" />
+            <path fill="#ffdab0"
+              d="M0 388 146 293Q203 259 263 357L350 384Q397 383 439 351C480 321 507 385 556 397L682 475 748 478Q852 435 900 412C958 377 977 396 1021 357S1070 310 1115 354L1208 407 1390 315 1440 340V570H0Z" />
+            <path fill="#ffc48b"
+              d="M0 321Q52 253 110 340L179 365Q218 368 249 337Q278 311 308 346L370 406Q414 442 448 406C477 380 498 423 548 444Q631 484 701 496L877 476 963 428Q994 407 1024 413C1084 389 1093 355 1127 371Q1161 388 1229 350L1337 305 1440 233V570H0Z" />
+            <path fill="#f39a78"
+              d="M0 323Q60 366 121 377Q157 383 215 354Q250 337 286 389Q315 425 365 437L448 452Q542 470 626 504L785 511 888 482Q932 463 968 452C1046 433 1027 410 1084 414Q1121 412 1164 385C1228 340 1250 383 1306 348Q1397 295 1440 311V570H0Z" />
+            <g fill="#ffeacd">
+              <rect x="1012" y="322" width="147" height="6" rx="3" />
+              <rect x="1139" y="334" width="57" height="4" rx="2" />
+              <rect x="290" y="385" width="124" height="5" rx="3" />
+              <rect x="323" y="395" width="53" height="3" rx="2" />
             </g>
-            <g class="sky-right">
-              <use href="#bird" transform="translate(1087 236) rotate(-7) scale(.72)" />
-              <use href="#bird" transform="translate(1051 222) rotate(6) scale(.42)" />
-            </g>
-          </g>
-          <path fill="#ffdab0"
-            d="M0 388 146 293Q203 259 263 357L350 384Q397 383 439 351C480 321 507 385 556 397L682 475 748 478Q852 435 900 412C958 377 977 396 1021 357S1070 310 1115 354L1208 407 1390 315 1440 340V570H0Z" />
-          <path fill="#ffc48b"
-            d="M0 321Q52 253 110 340L179 365Q218 368 249 337Q278 311 308 346L370 406Q414 442 448 406C477 380 498 423 548 444Q631 484 701 496L877 476 963 428Q994 407 1024 413C1084 389 1093 355 1127 371Q1161 388 1229 350L1337 305 1440 233V570H0Z" />
-          <path fill="#f39a78"
-            d="M0 323Q60 366 121 377Q157 383 215 354Q250 337 286 389Q315 425 365 437L448 452Q542 470 626 504L785 511 888 482Q932 463 968 452C1046 433 1027 410 1084 414Q1121 412 1164 385C1228 340 1250 383 1306 348Q1397 295 1440 311V570H0Z" />
-          <g fill="#ffeacd">
-            <rect x="1012" y="322" width="147" height="6" rx="3" />
-            <rect x="1139" y="334" width="57" height="4" rx="2" />
-            <rect x="290" y="385" width="124" height="5" rx="3" />
-            <rect x="323" y="395" width="53" height="3" rx="2" />
-          </g>
-          <path fill="#e87b60"
-            d="M0 345Q109 349 199 420Q231 439 273 442C369 445 407 478 508 495L569 506 836 508Q960 473 1010 475L1095 448Q1207 390 1258 409Q1341 400 1440 330V570H0Z" />
-          <path fill="#ffd49c" d="M0 503H1440V570H0Z" />
-          <path
-            d="M365 508H546m31 0h52m259 1h183m-652 11h81m-30 6h187m-125 9h48m70-19h139m-69 7h112m-16-9h98m-46 17h119m-392 16h112m-63 11h130m46-16h120m-18 13h94M384 547h110"
-            stroke="#fff0d6" stroke-width="4" stroke-linecap="round" />
-          <path fill="#cc5e50"
-            d="M0 356 103 400 181 454 280 475 340 482 380 496 495 509H0ZM1440 376 1288 442 1190 456 1071 491 939 502 911 508H1440Z" />
-          <g fill="#9d4038" color="#9d4038">
-            <use href="#pagoda" transform="translate(1228 285) scale(.96)" />
-            <use href="#pine" transform="translate(1139 451) scale(.46)" />
-            <use href="#pine" transform="translate(1342 433) scale(.82)" />
-            <use href="#pine" transform="translate(1108 466) scale(.29)" />
+            <path fill="#e87b60"
+              d="M0 345Q109 349 199 420Q231 439 273 442C369 445 407 478 508 495L569 506 836 508Q960 473 1010 475L1095 448Q1207 390 1258 409Q1341 400 1440 330V570H0Z" />
+            <path fill="#ffd49c" d="M0 503H1440V570H0Z" />
             <path
-              d="M1440 399 1404 423 1355 413 1319 431 1251 435 1195 433 1158 444 1141 440 1100 461 1070 466 1044 481 1027 492 1018 505H1440Z" />
-          </g>
-          <g fill="#a7463e">
-            <use href="#pine" transform="translate(207 471) scale(.66)" />
-            <use href="#pine" transform="translate(268 485) scale(.39)" />
-            <use href="#pine" transform="translate(301 499) scale(.29)" />
-            <path d="M0 390 152 435 180 456 235 466 250 481 297 487 333 503 387 508 417 520H0Z" />
-          </g>
-          <use href="#sailboat" transform="translate(601 535)" fill="#742720" />
-          <g fill="#772c29">
-            <use href="#pine" transform="translate(53 422) rotate(13) scale(1.23)" />
-            <use href="#pine" transform="translate(136 463) rotate(14) scale(.72)" />
-            <use href="#pine" transform="translate(1411 451) rotate(-10) scale(.95)" />
-            <use href="#pine" transform="translate(1335 486) scale(.49)" />
-            <path
-              d="M0 396 28 408 62 401 91 423 115 432 132 452 160 458 205 493 258 504 280 520 350 537 397 544 421 553 505 570H0ZM1440 424 1410 432 1389 453 1338 466 1317 475 1285 479 1252 497 1227 497 1206 510 1146 516 1100 537 1079 540 1050 552 987 558 960 570H1440Z" />
-          </g>
-          <path fill="url(#waves)"
-            d="M0 452Q49 420 75 476Q109 459 137 499Q186 482 207 525Q248 496 276 543Q321 520 340 560Q385 540 410 570H0ZM1440 455Q1408 434 1382 474Q1342 453 1308 500Q1269 481 1244 524Q1203 500 1179 541Q1143 519 1110 555Q1082 541 1053 570H1440Z" />
-        </svg>
-        <svg class="lights left" viewBox="0 0 360 295">
-          <use href="#hanging" />
-        </svg>
-        <svg class="lights right" viewBox="0 0 360 295">
-          <use href="#hanging" />
-        </svg>
-      </div>
-      <div class="location"><svg class="icon" aria-hidden="true">
-          <use href="#pin" />
-        </svg><span data-el="Τσιλιβί, Ζάκυνθος" data-zh="希腊扎金索斯 · 蒂锡利维">Tsilivi, Zakynthos</span></div>
-      <h1><span>Courser</span> Chinese Restaurant</h1>
-      <p class="tagline" data-el="Αυθεντική κινεζική κουζίνα από την οικογένειά μας στο Τσιλιβί της Ζακύνθου."
-        data-zh="扎金索斯蒂锡利维家族中餐厅，为您新鲜现做地道中餐。">Authentic Chinese food, freshly prepared by our family in Tsilivi,
-        Zakynthos.</p>
-      <div class="actions">
-        <a class="btn primary" href="#menu"><svg class="icon bowl" aria-hidden="true">
-            <use href="#bowl" />
-          </svg><span data-el="Δείτε το μενού" data-zh="浏览菜单">View Menu</span></a>
-        <a class="btn secondary" href="#visit"><svg class="icon" aria-hidden="true">
-            <use href="#chat" />
-          </svg><span data-el="Κράτηση με μήνυμα" data-zh="社交平台预订">Book via Social Media</span></a>
-      </div>
-      <div class="status"></div>
-    </section>
-
-    <section class="menu" id="menu" aria-labelledby="menu-title">
-      <div class="wrap">
-        <div class="heading">
-          <svg class="ornament" aria-hidden="true">
-            <use href="#ornament" />
+              d="M365 508H546m31 0h52m259 1h183m-652 11h81m-30 6h187m-125 9h48m70-19h139m-69 7h112m-16-9h98m-46 17h119m-392 16h112m-63 11h130m46-16h120m-18 13h94M384 547h110"
+              stroke="#fff0d6" stroke-width="4" stroke-linecap="round" />
+            <path fill="#cc5e50"
+              d="M0 356 103 400 181 454 280 475 340 482 380 496 495 509H0ZM1440 376 1288 442 1190 456 1071 491 939 502 911 508H1440Z" />
+            <g fill="#9d4038" color="#9d4038">
+              <use href="#pagoda" transform="translate(1228 285) scale(.96)" />
+              <use href="#pine" transform="translate(1139 451) scale(.46)" />
+              <use href="#pine" transform="translate(1342 433) scale(.82)" />
+              <use href="#pine" transform="translate(1108 466) scale(.29)" />
+              <path
+                d="M1440 399 1404 423 1355 413 1319 431 1251 435 1195 433 1158 444 1141 440 1100 461 1070 466 1044 481 1027 492 1018 505H1440Z" />
+            </g>
+            <g fill="#a7463e">
+              <use href="#pine" transform="translate(207 471) scale(.66)" />
+              <use href="#pine" transform="translate(268 485) scale(.39)" />
+              <use href="#pine" transform="translate(301 499) scale(.29)" />
+              <path d="M0 390 152 435 180 456 235 466 250 481 297 487 333 503 387 508 417 520H0Z" />
+            </g>
+            <use href="#sailboat" transform="translate(601 535)" fill="#742720" />
+            <g fill="#772c29">
+              <use href="#pine" transform="translate(53 422) rotate(13) scale(1.23)" />
+              <use href="#pine" transform="translate(136 463) rotate(14) scale(.72)" />
+              <use href="#pine" transform="translate(1411 451) rotate(-10) scale(.95)" />
+              <use href="#pine" transform="translate(1335 486) scale(.49)" />
+              <path
+                d="M0 396 28 408 62 401 91 423 115 432 132 452 160 458 205 493 258 504 280 520 350 537 397 544 421 553 505 570H0ZM1440 424 1410 432 1389 453 1338 466 1317 475 1285 479 1252 497 1227 497 1206 510 1146 516 1100 537 1079 540 1050 552 987 558 960 570H1440Z" />
+            </g>
+            <path fill="url(#waves)"
+              d="M0 452Q49 420 75 476Q109 459 137 499Q186 482 207 525Q248 496 276 543Q321 520 340 560Q385 540 410 570H0ZM1440 455Q1408 434 1382 474Q1342 453 1308 500Q1269 481 1244 524Q1203 500 1179 541Q1143 519 1110 555Q1082 541 1053 570H1440Z" />
           </svg>
-          <h2 id="menu-title" data-el="Το μενού μας" data-zh="餐厅菜单">Our Menu</h2>
-          <svg class="ornament" aria-hidden="true">
-            <use href="#ornament" />
+          <svg class="lights left" viewBox="0 0 360 295">
+            <use href="#hanging" />
+          </svg>
+          <svg class="lights right" viewBox="0 0 360 295">
+            <use href="#hanging" />
           </svg>
         </div>
-        <p class="takeaway-banner">
-          <svg class="icon" aria-hidden="true">
-            <use href="#bag" />
-          </svg>
-          <span><strong data-el="Διαθέσιμο και σε πακέτο (takeaway)" data-zh="支持外带打包">Takeaway available</strong><span
-              aria-hidden="true"> · </span><span
-              data-el="Απολαύστε τα πιάτα μας στον χώρο μας ή παραγγείλτε για παραλαβή." data-zh="欢迎堂食，也可点餐打包自取。">Dine
-              in with us or order for collection.</span></span>
-        </p>
-        <div class="scrollbar">
-          <button class="prev arrow" aria-label="Previous categories" hidden><svg class="icon">
-              <use href="#chevron" />
-            </svg></button>
-          <div class="tabs" role="group" aria-label="Categories"></div>
-          <button class="next arrow" aria-label="More categories" hidden><svg class="icon">
-              <use href="#chevron" />
-            </svg></button>
-          <button class="quick-search" aria-label="Search menu"><svg class="icon" aria-hidden="true">
-              <use href="#search" />
-            </svg></button>
-        </div>
-        <div class="filters">
-          <label class="search">
-            <svg class="icon" aria-hidden="true">
-              <use href="#search" />
-            </svg>
-            <input type="search" autocomplete="off" id="query" placeholder="Search dishes or ingredients"
-              aria-label="Search dishes or ingredients">
-          </label>
-          <label class="picker">
-            <select id="category" aria-label="Choose a category"></select>
-            <svg class="icon" aria-hidden="true">
-              <use href="#chevron" />
-            </svg>
-          </label>
-        </div>
-        <p class="notice"
-          data-el="Για αλλεργίες και διατροφικές ανάγκες, ρωτήστε μας πριν παραγγείλετε. Πείτε μας πόσο καυτερό θέλετε το πιάτο σας."
-          data-zh="如有食物过敏或特殊饮食需求，请在点餐前告知我们；您也可以按个人口味调整辣度。">Please ask us about allergies and dietary needs before
-          ordering. Let us know how spicy you like your food.</p>
-        <div class="results">
-          <p role="status" id="count"></p>
-          <button class="reset" hidden data-el="Καθαρισμός φίλτρων" data-zh="清除筛选">Clear filters</button>
-        </div>
-        <div id="dishes"></div>
-        <noscript>Enable JavaScript to search our menu. <a href="https://www.facebook.com/cctsilivi">Message us on
-            Facebook</a> for details.</noscript>
-      </div>
-    </section>
-    <section class="story" id="story" aria-labelledby="story-title">
-      <svg class="lights left" viewBox="0 0 360 295" aria-hidden="true">
-        <use href="#hanging" />
-      </svg>
-      <svg class="lights right" viewBox="0 0 360 295" aria-hidden="true">
-        <use href="#hanging" />
-      </svg>
-      <svg class="mark" style="--cutout:var(--red)" aria-hidden="true">
-        <use href="#qilin" />
-      </svg>
-      <h2 id="story-title" data-el="Η ιστορία μας" data-zh="我们的故事">Our Story</h2>
-      <div class="story-since" data-el="Από το 1993" data-zh="始于 1993 年">Since 1993</div>
-      <p data-el="Οικογενειακή επιχείρηση στη Ζάκυνθο από το 1993, στο Courser μαγειρεύουμε όπως στο σπίτι μας. Ετοιμάζουμε κάθε πιάτο τη στιγμή που το παραγγέλνετε και το φέρνουμε στη μέση του τραπεζιού για να το μοιραστείτε. Είτε μένετε στο Τσιλιβί είτε περνάτε εδώ τις διακοπές σας, η οικογένειά μας θα χαρεί να σας υποδεχτεί."
-        data-zh="自 1993 年起扎根扎金索斯的家族中餐厅——瑞麟阁（Courser），我们像在家里一样用心烹制每一道菜。所有菜品均新鲜现做，端上餐桌供家人朋友共享。无论您居住在蒂锡利维，还是刚踏上这座海岛度假，我们一家都热忱欢迎您的到来。">
-        Family-run in Zakynthos since 1993, at Courser we cook the way we eat at home. We prepare each dish fresh and
-        bring it to the middle of the table for everyone to share. Whether you live here in Tsilivi or you’ve just
-        arrived on the island, our family would love to welcome you for dinner.</p>
-      <div class="story-gallery" role="region" aria-roledescription="carousel" hidden>
-        <div class="story-stage" tabindex="0">
-          <div class="story-track"></div>
-          <button class="story-nav story-prev" hidden><svg class="icon" aria-hidden="true">
-              <use href="#chevron" />
-            </svg></button>
-          <button class="story-nav story-next" hidden><svg class="icon" aria-hidden="true">
-              <use href="#chevron" />
-            </svg></button>
-        </div>
-        <div class="story-caption" aria-live="polite"></div>
-        <div class="story-dots" role="tablist" hidden></div>
-      </div>
-    </section>
-    <section id="reviews" class="reviews wrap" aria-labelledby="reviews-title">
-      <div class="heading">
-        <svg class="ornament" aria-hidden="true">
-          <use href="#ornament" />
-        </svg>
-        <h2 id="reviews-title" data-el="Κριτικές πελατών" data-zh="宾客评价">Guest Reviews</h2>
-        <svg class="ornament" aria-hidden="true">
-          <use href="#ornament" />
-        </svg>
-      </div>
-      <p class="review-intro" data-el="Επιλεγμένα αποσπάσματα από κριτικές πέντε αστέρων, με τις πιο πρόσφατες πρώτα."
-        data-zh="精选五星好评，按最新时间排序。">Selected five-star reviews, newest first.</p>
-      <div id="review-list" class="grid"></div>
-      <template id="review-template">
-        <figure class="review-card">
-          <div class="review-stars" role="img">★★★★★</div>
-          <blockquote>
-            <svg class="quote-mark" viewBox="0 0 36 28" aria-hidden="true">
-              <use href="#quote-mark" />
-            </svg>
-            <span dir="auto"></span>
-          </blockquote>
-          <figcaption>
-            <div><strong dir="auto"></strong><time></time></div>
-            <a target="_blank" rel="noopener noreferrer"><span></span><svg class="icon" aria-hidden="true">
-                <use href="#external" />
-              </svg></a>
-          </figcaption>
-        </figure>
-      </template>
-      <button class="review-toggle" aria-controls="review-list" aria-expanded="false">
-        <span class="show-reviews" data-el="Περισσότερες κριτικές" data-zh="查看更多评价">Show more reviews</span>
-        <span class="hide-reviews" data-el="Λιγότερες κριτικές" data-zh="收起部分评价">Show fewer reviews</span>
-        <svg class="icon" aria-hidden="true">
-          <use href="#chevron" />
-        </svg>
-      </button>
-      <div class="review-links">
-        <a class="btn secondary"
-          href="https://www.google.com/maps/place/@37.809336,20.872417,17z/data=!4m10!3m9!1s0x136746441988457d:0x321cd3c0cc5096c5!5m2!4m1!1i2!8m2!3d37.809336!4d20.872417!9m1!1b1"
-          target="_blank" rel="noopener noreferrer"><span data-el="Όλες οι κριτικές στο Google"
-            data-zh="查看全部 Google 评价">All Google reviews</span><svg class="icon" aria-hidden="true">
-            <use href="#external" />
-          </svg></a>
-        <a class="btn secondary"
-          href="https://www.tripadvisor.co.uk/Restaurant_Review-g775851-d7249867-Reviews-Courser_Chinese_Restaurant-Tsilivi_Planos_Zakynthos_Ionian_Islands.html#REVIEWS"
-          target="_blank" rel="noopener noreferrer"><span data-el="Όλες οι κριτικές στο Tripadvisor"
-            data-zh="查看全部 Tripadvisor 评价">All Tripadvisor reviews</span><svg class="icon" aria-hidden="true">
-            <use href="#external" />
-          </svg></a>
-      </div>
-    </section>
-    <section id="visit" class="visit wrap" aria-labelledby="visit-title">
-      <div>
-        <h2 id="visit-title" data-el="Κρατήσεις και επικοινωνία" data-zh="预订餐位与联系我们">Book a Table or Message Us</h2>
-        <p data-el="Για κρατήσεις ή ερωτήσεις για την επόμενη επίσκεψή σας, στείλτε μας μήνυμα στο Facebook. Γράψτε μας την ημερομηνία, την ώρα και τον αριθμό ατόμων και περιμένετε την επιβεβαίωσή μας."
-          data-zh="计划前来用餐？欢迎在 Facebook 给我们发私信，告知您的日期、时间与用餐人数，我们会及时回复确认餐位或解答您的任何问题。">Planning a visit? Message us on
-          Facebook with your preferred date, time and number of guests. We’ll reply to confirm availability or answer
-          any questions.</p>
-        <a class="social" data-link="facebook" target="_blank" rel="noopener noreferrer">
-          <span class="round"><svg class="icon" aria-hidden="true">
-              <use href="#facebook" />
-            </svg></span>
-          <span>Facebook <small>@cctsilivi</small></span><svg class="icon" aria-hidden="true">
-            <use href="#external" />
-          </svg>
-        </a>
-        <a class="social" data-link="tripadvisor" target="_blank" rel="noopener noreferrer">
-          <span class="round"><svg class="icon" aria-hidden="true">
-              <use href="#tripadvisor" />
-            </svg></span>
-          <span>Tripadvisor <small data-el="Κριτικές &amp; φωτογραφίες" data-zh="宾客评价与照片">Reviews &amp;
-              photos</small></span><svg class="icon" aria-hidden="true">
-            <use href="#external" />
-          </svg>
-        </a>
-        <a class="social" data-link="phone">
-          <span class="round"><svg class="icon" aria-hidden="true">
-              <use href="#phone" />
-            </svg></span>
-          <span><span data-el="Τηλέφωνο" data-zh="致电餐厅">Call us</span><small class="number"></small></span><svg
-            class="icon" aria-hidden="true">
-            <use href="#external" />
-          </svg>
-        </a>
-      </div>
-      <div class="find">
-        <h2 data-el="Βρείτε μας στο Τσιλιβί" data-zh="餐厅位置">Find Us in Tsilivi</h2>
-        <p data-el="Κοντά στην εκκλησία, Τσιλιβί (Πλάνος), Ζάκυνθος 291 00, Ελλάδα"
-          data-zh="希腊扎金索斯岛蒂锡利维（Planos）当地教堂附近，邮编 291 00">Near the local church, Tsilivi (Planos), Zakynthos 291 00,
-          Greece</p>
-        <h3 data-el="Ωράριο λειτουργίας" data-zh="营业时间">Opening Hours</h3>
-        <div class="status"></div>
-        <p class="note"></p>
-        <h3 data-el="Πακέτο (Takeaway)" data-zh="外带打包">Takeaway</h3>
-        <p class="subnote"
-          data-el="Διαθέσιμο για παραλαβή από το εστιατόριο κατά τις ώρες λειτουργίας. Καλέστε μας ή περάστε από τον χώρο μας για την παραγγελία σας."
-          data-zh="营业时间内均可提供外带自取服务，欢迎致电或直接到店点餐。">Available for collection during opening hours. Call us or stop by the
-          restaurant to place an order.</p>
-        <a class="btn primary" data-link="maps" target="_blank" rel="noopener noreferrer"><svg class="icon"
-            aria-hidden="true">
+        <div class="location"><svg class="icon" aria-hidden="true">
             <use href="#pin" />
-          </svg><span data-el="Άνοιγμα στους Χάρτες Google" data-zh="在 Google 地图中打开">Open in Google Maps</span></a>
-      </div>
-    </section>
+          </svg><span data-el="Τσιλιβί, Ζάκυνθος" data-zh="希腊扎金索斯 · 蒂锡利维">Tsilivi, Zakynthos</span></div>
+        <h1><span>Courser</span> Chinese Restaurant</h1>
+        <p class="tagline" data-el="Αυθεντική κινεζική κουζίνα από την οικογένειά μας στο Τσιλιβί της Ζακύνθου."
+          data-zh="扎金索斯蒂锡利维家族中餐厅，为您新鲜现做地道中餐。">Authentic Chinese food, freshly prepared by our family in Tsilivi,
+          Zakynthos.</p>
+        <div class="actions">
+          <a class="btn primary" href="#menu"><svg class="icon bowl" aria-hidden="true">
+              <use href="#bowl" />
+            </svg><span data-el="Δείτε το μενού" data-zh="浏览菜单">View Menu</span></a>
+          <a class="btn secondary" href="#visit"><svg class="icon" aria-hidden="true">
+              <use href="#chat" />
+            </svg><span data-el="Κράτηση με μήνυμα" data-zh="社交平台预订">Book via Social Media</span></a>
+        </div>
+        <div class="status"></div>
+      </section>
+
+      <section class="menu" id="menu" data-view="menu" aria-labelledby="menu-title" hidden>
+          <div class="wrap">
+            <a class="menu-back" href="#top"><svg class="icon" aria-hidden="true">
+                <use href="#chevron" />
+              </svg><span data-el="Επιστροφή στην αρχική" data-zh="返回首页">Back to Home</span></a>
+            <div class="heading">
+              <svg class="ornament" aria-hidden="true">
+                <use href="#ornament" />
+              </svg>
+              <h2 id="menu-title" data-el="Το μενού μας" data-zh="餐厅菜单">Our Menu</h2>
+              <svg class="ornament" aria-hidden="true">
+                <use href="#ornament" />
+              </svg>
+            </div>
+            <p class="takeaway-banner">
+              <svg class="icon" aria-hidden="true">
+                <use href="#bag" />
+              </svg>
+              <span><strong data-el="Διαθέσιμο και σε πακέτο (takeaway)" data-zh="支持外带打包">Takeaway
+                  available</strong><span aria-hidden="true"> · </span><span
+                  data-el="Απολαύστε τα πιάτα μας στον χώρο μας ή παραγγείλτε για παραλαβή."
+                  data-zh="欢迎堂食，也可点餐打包自取。">Dine
+                  in with us or order for collection.</span></span>
+            </p>
+            <div class="scrollbar">
+              <button class="prev arrow" aria-label="Previous categories" hidden><svg class="icon">
+                  <use href="#chevron" />
+                </svg></button>
+              <div class="tabs" role="group" aria-label="Categories"></div>
+              <button class="next arrow" aria-label="More categories" hidden><svg class="icon">
+                  <use href="#chevron" />
+                </svg></button>
+              <button class="quick-search" aria-label="Search menu"><svg class="icon" aria-hidden="true">
+                  <use href="#search" />
+                </svg></button>
+            </div>
+            <div class="filters">
+              <label class="search">
+                <svg class="icon" aria-hidden="true">
+                  <use href="#search" />
+                </svg>
+                <input type="search" autocomplete="off" id="query" placeholder="Search dishes or ingredients"
+                  aria-label="Search dishes or ingredients">
+              </label>
+              <label class="picker">
+                <select id="category" aria-label="Choose a category"></select>
+                <svg class="icon" aria-hidden="true">
+                  <use href="#chevron" />
+                </svg>
+              </label>
+            </div>
+            <p class="notice"
+              data-el="Για αλλεργίες και διατροφικές ανάγκες, ρωτήστε μας πριν παραγγείλετε. Πείτε μας πόσο καυτερό θέλετε το πιάτο σας."
+              data-zh="如有食物过敏或特殊饮食需求，请在点餐前告知我们；您也可以按个人口味调整辣度。">Please ask us about allergies and dietary needs before
+              ordering. Let us know how spicy you like your food.</p>
+            <div class="results">
+              <p role="status" id="count"></p>
+              <button class="reset" hidden data-el="Καθαρισμός φίλτρων" data-zh="清除筛选">Clear filters</button>
+            </div>
+            <div id="dishes"></div>
+            <noscript>Enable JavaScript to search our menu. <a href="https://www.facebook.com/cctsilivi">Message us on
+                Facebook</a> for details.</noscript>
+          </div>
+        </section>
+        <section class="story" id="story" data-view="home" aria-labelledby="story-title">
+            <svg class="lights left" viewBox="0 0 360 295" aria-hidden="true">
+              <use href="#hanging" />
+            </svg>
+            <svg class="lights right" viewBox="0 0 360 295" aria-hidden="true">
+              <use href="#hanging" />
+            </svg>
+            <svg class="mark" style="--cutout:var(--red)" aria-hidden="true">
+              <use href="#qilin" />
+            </svg>
+            <h2 id="story-title" data-el="Η ιστορία μας" data-zh="我们的故事">Our Story</h2>
+            <div class="story-since" data-el="Από το 1993" data-zh="始于 1993 年">Since 1993</div>
+            <p data-el="Οικογενειακή επιχείρηση στη Ζάκυνθο από το 1993, στο Courser μαγειρεύουμε όπως στο σπίτι μας. Ετοιμάζουμε κάθε πιάτο τη στιγμή που το παραγγέλνετε και το φέρνουμε στη μέση του τραπεζιού για να το μοιραστείτε. Είτε μένετε στο Τσιλιβί είτε περνάτε εδώ τις διακοπές σας, η οικογένειά μας θα χαρεί να σας υποδεχτεί."
+              data-zh="自 1993 年起扎根扎金索斯的家族中餐厅——瑞麟阁（Courser），我们像在家里一样用心烹制每一道菜。所有菜品均新鲜现做，端上餐桌供家人朋友共享。无论您居住在蒂锡利维，还是刚踏上这座海岛度假，我们一家都热忱欢迎您的到来。">
+              Family-run in Zakynthos since 1993, at Courser we cook the way we eat at home. We prepare each dish fresh
+              and
+              bring it to the middle of the table for everyone to share. Whether you live here in Tsilivi or you’ve just
+              arrived on the island, our family would love to welcome you for dinner.</p>
+            <div class="story-gallery" role="region" aria-roledescription="carousel" hidden>
+              <div class="story-stage" tabindex="0">
+                <div class="story-track"></div>
+                <button class="story-nav story-prev" hidden><svg class="icon" aria-hidden="true">
+                    <use href="#chevron" />
+                  </svg></button>
+                <button class="story-nav story-next" hidden><svg class="icon" aria-hidden="true">
+                    <use href="#chevron" />
+                  </svg></button>
+              </div>
+              <div class="story-caption" aria-live="polite"></div>
+              <div class="story-dots" role="tablist" hidden></div>
+            </div>
+          </section>
+          <section id="reviews" class="reviews wrap" data-view="home" aria-labelledby="reviews-title">
+              <div class="heading">
+                <svg class="ornament" aria-hidden="true">
+                  <use href="#ornament" />
+                </svg>
+                <h2 id="reviews-title" data-el="Κριτικές πελατών" data-zh="宾客评价">Guest Reviews</h2>
+                <svg class="ornament" aria-hidden="true">
+                  <use href="#ornament" />
+                </svg>
+              </div>
+              <p class="review-intro"
+                data-el="Επιλεγμένα αποσπάσματα από κριτικές πέντε αστέρων, με τις πιο πρόσφατες πρώτα."
+                data-zh="精选五星好评，按最新时间排序。">Selected five-star reviews, newest first.</p>
+              <div id="review-list" class="grid"></div>
+              <template id="review-template">
+                <figure class="review-card">
+                  <div class="review-stars" role="img">★★★★★</div>
+                  <blockquote>
+                    <svg class="quote-mark" viewBox="0 0 36 28" aria-hidden="true">
+                      <use href="#quote-mark" />
+                    </svg>
+                    <span dir="auto"></span>
+                  </blockquote>
+                  <figcaption>
+                    <div><strong dir="auto"></strong><time></time></div>
+                    <a target="_blank" rel="noopener noreferrer"><span></span><svg class="icon" aria-hidden="true">
+                        <use href="#external" />
+                      </svg></a>
+                  </figcaption>
+                </figure>
+              </template>
+              <button class="review-toggle" aria-controls="review-list" aria-expanded="false">
+                <span class="show-reviews" data-el="Περισσότερες κριτικές" data-zh="查看更多评价">Show more reviews</span>
+                <span class="hide-reviews" data-el="Λιγότερες κριτικές" data-zh="收起部分评价">Show fewer reviews</span>
+                <svg class="icon" aria-hidden="true">
+                  <use href="#chevron" />
+                </svg>
+              </button>
+              <div class="review-links">
+                <a class="btn secondary"
+                  href="https://www.google.com/maps/place/@37.809336,20.872417,17z/data=!4m10!3m9!1s0x136746441988457d:0x321cd3c0cc5096c5!5m2!4m1!1i2!8m2!3d37.809336!4d20.872417!9m1!1b1"
+                  target="_blank" rel="noopener noreferrer"><span data-el="Όλες οι κριτικές στο Google"
+                    data-zh="查看全部 Google 评价">All Google reviews</span><svg class="icon" aria-hidden="true">
+                    <use href="#external" />
+                  </svg></a>
+                <a class="btn secondary"
+                  href="https://www.tripadvisor.co.uk/Restaurant_Review-g775851-d7249867-Reviews-Courser_Chinese_Restaurant-Tsilivi_Planos_Zakynthos_Ionian_Islands.html#REVIEWS"
+                  target="_blank" rel="noopener noreferrer"><span data-el="Όλες οι κριτικές στο Tripadvisor"
+                    data-zh="查看全部 Tripadvisor 评价">All Tripadvisor reviews</span><svg class="icon" aria-hidden="true">
+                    <use href="#external" />
+                  </svg></a>
+              </div>
+            </section>
+            <section id="visit" class="visit wrap" aria-labelledby="visit-title">
+                <div>
+                  <h2 id="visit-title" data-el="Κρατήσεις και επικοινωνία" data-zh="预订餐位与联系我们">Book a Table or Message
+                    Us</h2>
+                  <p data-el="Για κρατήσεις ή ερωτήσεις για την επόμενη επίσκεψή σας, στείλτε μας μήνυμα στο Facebook. Γράψτε μας την ημερομηνία, την ώρα και τον αριθμό ατόμων και περιμένετε την επιβεβαίωσή μας."
+                    data-zh="计划前来用餐？欢迎在 Facebook 给我们发私信，告知您的日期、时间与用餐人数，我们会及时回复确认餐位或解答您的任何问题。">Planning a visit? Message
+                    us on
+                    Facebook with your preferred date, time and number of guests. We’ll reply to confirm availability or
+                    answer
+                    any questions.</p>
+                  <a class="social" data-link="facebook" target="_blank" rel="noopener noreferrer">
+                    <span class="round"><svg class="icon" aria-hidden="true">
+                        <use href="#facebook" />
+                      </svg></span>
+                    <span>Facebook <small>@cctsilivi</small></span><svg class="icon" aria-hidden="true">
+                      <use href="#external" />
+                    </svg>
+                  </a>
+                  <a class="social" data-link="tripadvisor" target="_blank" rel="noopener noreferrer">
+                    <span class="round"><svg class="icon" aria-hidden="true">
+                        <use href="#tripadvisor" />
+                      </svg></span>
+                    <span>Tripadvisor <small data-el="Κριτικές &amp; φωτογραφίες" data-zh="宾客评价与照片">Reviews &amp;
+                        photos</small></span><svg class="icon" aria-hidden="true">
+                      <use href="#external" />
+                    </svg>
+                  </a>
+                  <a class="social" data-link="phone">
+                    <span class="round"><svg class="icon" aria-hidden="true">
+                        <use href="#phone" />
+                      </svg></span>
+                    <span><span data-el="Τηλέφωνο" data-zh="致电餐厅">Call us</span><small
+                        class="number"></small></span><svg class="icon" aria-hidden="true">
+                      <use href="#external" />
+                    </svg>
+                  </a>
+                </div>
+                <div class="find">
+                  <h2 data-el="Βρείτε μας στο Τσιλιβί" data-zh="餐厅位置">Find Us in Tsilivi</h2>
+                  <p data-el="Κοντά στην εκκλησία, Τσιλιβί (Πλάνος), Ζάκυνθος 291 00, Ελλάδα"
+                    data-zh="希腊扎金索斯岛蒂锡利维（Planos）当地教堂附近，邮编 291 00">Near the local church, Tsilivi (Planos), Zakynthos 291
+                    00,
+                    Greece</p>
+                  <h3 data-el="Ωράριο λειτουργίας" data-zh="营业时间">Opening Hours</h3>
+                  <div class="status"></div>
+                  <p class="note"></p>
+                  <h3 data-el="Πακέτο (Takeaway)" data-zh="外带打包">Takeaway</h3>
+                  <p class="subnote"
+                    data-el="Διαθέσιμο για παραλαβή από το εστιατόριο κατά τις ώρες λειτουργίας. Καλέστε μας ή περάστε από τον χώρο μας για την παραγγελία σας."
+                    data-zh="营业时间内均可提供外带自取服务，欢迎致电或直接到店点餐。">Available for collection during opening hours. Call us or
+                    stop by the
+                    restaurant to place an order.</p>
+                  <a class="btn primary" data-link="maps" target="_blank" rel="noopener noreferrer"><svg class="icon"
+                      aria-hidden="true">
+                      <use href="#pin" />
+                    </svg><span data-el="Άνοιγμα στους Χάρτες Google" data-zh="在 Google 地图中打开">Open in Google
+                      Maps</span></a>
+                </div>
+              </section>
   </main>
   <footer>
     <div class="wrap">
@@ -3756,17 +3791,81 @@
       if (event.key === "Escape" && $("#nav").classList.contains("open")) { menuOpen(false); menuButton.focus() }
     });
     document.addEventListener("focusin", event => { if (!event.target.closest("header")) menuOpen(false) });
+    let view = "home";
+    const homeSections = $$("main > section[data-view=home]");
+    const menuSection = $("#menu");
+
+    function routeForHash(hash) {
+      if (hash === "#visit") return view;
+      return hash === "#menu" || hash.startsWith("#menu-") ? "menu" : "home";
+    }
+
+    function setView(nextView, targetHash, instant) {
+      const changed = view !== nextView;
+      view = nextView;
+      const isMenu = view === "menu";
+      homeSections.forEach(s => s.hidden = isMenu);
+      menuSection.hidden = !isMenu;
+      if (isMenu) {
+        arrows();
+        const target = targetHash && (targetHash === "#visit" || targetHash.startsWith("#menu-")) ? $(targetHash) : null;
+        if (target) target.scrollIntoView({ behavior: changed || instant ? "instant" : motion() });
+        else window.scrollTo({ top: 0, behavior: "instant" });
+      } else {
+        const section = targetHash && targetHash !== "#top" ? $(targetHash) : null;
+        if (section) section.scrollIntoView({ behavior: changed || instant ? "instant" : motion() });
+        else window.scrollTo({ top: 0, behavior: changed || instant ? "instant" : motion() });
+      }
+      updateNav();
+    }
+
+    function syncFromHash(instant) {
+      const hash = location.hash || "#top";
+      setView(routeForHash(hash), hash, instant);
+    }
+
+    document.addEventListener("click", event => {
+      const link = event.target.closest('a[href^="#"]');
+      if (!link) return;
+      const hash = link.getAttribute("href");
+      if (!hash || hash === "#") return;
+      event.preventDefault();
+      menuOpen(false);
+      const nextView = routeForHash(hash);
+      const targetUrl = hash === "#top" ? location.pathname + location.search : hash;
+      if (location.hash !== (hash === "#top" ? "" : hash)) history.pushState(null, "", targetUrl);
+      setView(nextView, hash, false);
+    });
+    window.addEventListener("hashchange", () => syncFromHash(true));
+    window.addEventListener("popstate", () => syncFromHash(true));
+
     function updateNav() {
       const offset = $("header").offsetHeight + 40;
-      const bounds = $("#menu").getBoundingClientRect();
-      $(".quick-actions").hidden = bounds.top > offset || bounds.bottom < innerHeight * .55;
-      if (bounds.top <= innerHeight && bounds.bottom > 0) highlightCategory();
       const bottom = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+      if (view === "menu") {
+        const bounds = menuSection.getBoundingClientRect();
+        $(".quick-actions").hidden = bounds.bottom < innerHeight * .55;
+        if (bounds.bottom > 0) highlightCategory();
+        const inVisit = bottom || $("#visit").getBoundingClientRect().top <= offset;
+        $$("nav a").forEach(link => {
+          const active = inVisit ? link.hash === "#visit" : link.hash === "#menu";
+          link.classList.toggle("active", active);
+          if (active) link.setAttribute("aria-current", inVisit ? "location" : "page"); else link.removeAttribute("aria-current");
+        });
+        return;
+      }
+      $(".quick-actions").hidden = true;
+      const storyTop = $("#story").getBoundingClientRect().top;
       $$("nav a").forEach(link => {
-        const box = $(link.hash).getBoundingClientRect();
-        const active = bottom ? link.hash === "#visit" : box.top <= offset && box.bottom > offset;
+        let active = false;
+        if (link.hash === "#top") active = !bottom && storyTop > offset;
+        else if (link.hash !== "#menu") {
+          const box = $(link.hash).getBoundingClientRect();
+          active = bottom ? link.hash === "#visit" : box.top <= offset && box.bottom > offset;
+        }
         link.classList.toggle("active", active);
-        if (active) link.setAttribute("aria-current", "location"); else link.removeAttribute("aria-current");
+        if (active) link.setAttribute("aria-current", link.hash === "#top" ? "page" : "location");
+        else link.removeAttribute("aria-current");
       });
     }
     window.addEventListener("scroll", updateNav, { passive: true });
@@ -3811,7 +3910,7 @@
     // Preserve the visible dish or section even if translated text changes the page height.
     $$(".lang button").forEach((button, index) => button.onclick = () => {
       if (language === index) return;
-      const landmarks = "main>section, .dish-group, .dish:not([hidden]), .find, footer";
+      const landmarks = "main>section:not([hidden]), .dish-group, .dish:not([hidden]), .find, footer";
       const top = $("header").offsetHeight;
       const positions = Array.from($$(landmarks), el => el.getBoundingClientRect().top);
       const current = positions.findLastIndex(y => y <= top + 2);
@@ -3822,6 +3921,7 @@
       }
     });
     translate(0);
+    syncFromHash(true);
   </script>
   <!-- Embedded Google Fonts licenses
 Copyright 2012 Google Inc. All Rights Reserved.
