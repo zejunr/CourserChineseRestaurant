@@ -47,12 +47,12 @@ console.log('OK: scripts valid, ' + storyPhotos.length + ' story photos verified
     # Derive live GitHub Pages URL from origin remote
     $remoteUrl = (git remote get-url origin 2>$null).Trim()
     $pagesUrl = ""
-    $settingsUrl = ""
+    $actionsUrl = ""
     if ($remoteUrl -match 'github\.com[:/]([^/]+)/([^/.]+?)(?:\.git)?$') {
         $owner = $Matches[1]
         $repo = $Matches[2]
         $pagesUrl = "https://$($owner.ToLower()).github.io/$repo/"
-        $settingsUrl = "https://github.com/$owner/$repo/settings/pages"
+        $actionsUrl = "https://github.com/$owner/$repo/actions"
     }
 
     $status = git status --porcelain
@@ -83,20 +83,11 @@ console.log('OK: scripts valid, ' + storyPhotos.length + ' story photos verified
     git push origin $branch
     if ($LASTEXITCODE -ne 0) { throw "git push failed." }
 
-    # If GitHub CLI is installed & authenticated, ensure Pages is enabled on this branch
-    if ($owner -and $repo -and (Get-Command gh -ErrorAction SilentlyContinue)) {
-        gh api "repos/$owner/$repo/pages" 2>$null | Out-Null
-        if ($LASTEXITCODE -ne 0) {
-            Write-Host "Enabling GitHub Pages on branch '$branch' (root)..." -ForegroundColor Cyan
-            gh api -X POST "repos/$owner/$repo/pages" -f "source[branch]=$branch" -f "source[path]=/" 2>$null | Out-Null
-        }
-    }
-
     Write-Host "`nPublished to GitHub!" -ForegroundColor Green
     if ($pagesUrl) {
-        Write-Host "Live site:      $pagesUrl" -ForegroundColor Green
-        Write-Host "Pages settings: $settingsUrl" -ForegroundColor DarkGray
-        Write-Host "(GitHub Pages usually updates within 1-2 minutes after pushing.)" -ForegroundColor DarkGray
+        Write-Host "Live site: $pagesUrl" -ForegroundColor Green
+        Write-Host "Actions:   $actionsUrl" -ForegroundColor Cyan
+        Write-Host "(GitHub Actions usually finishes deploying within ~30-60 seconds.)" -ForegroundColor DarkGray
     }
 }
 finally {
