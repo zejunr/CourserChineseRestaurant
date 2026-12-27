@@ -638,7 +638,8 @@
       width: min(24.5%, 420px);
       height: auto;
       position: absolute;
-      top: 0
+      top: 0;
+      overflow: visible
     }
 
     .left {
@@ -2470,6 +2471,131 @@
       .quick-actions {
         animation: unveil .2s ease-out
       }
+
+      @keyframes swayBig {
+        0%, 100% { transform: rotate(-2.4deg) }
+        50% { transform: rotate(2.4deg) }
+      }
+
+      @keyframes swaySmall {
+        0%, 100% { transform: rotate(3.2deg) }
+        50% { transform: rotate(-3.2deg) }
+      }
+
+      @keyframes cloudA {
+        from { transform: translateX(-460px) }
+        to { transform: translateX(1380px) }
+      }
+
+      @keyframes cloudB {
+        from { transform: translateX(-1185px) }
+        to { transform: translateX(475px) }
+      }
+
+      @keyframes cloudC {
+        from { transform: translateX(-242px) }
+        to { transform: translateX(1420px) }
+      }
+
+      @keyframes cloudD {
+        from { transform: translateX(-1389px) }
+        to { transform: translateX(251px) }
+      }
+
+      @keyframes glideLeft {
+        0%, 100% { transform: translate(0, 0) }
+        50% { transform: translate(34px, -11px) }
+      }
+
+      @keyframes glideRight {
+        0%, 100% { transform: translate(0, 0) }
+        50% { transform: translate(-30px, -9px) }
+      }
+
+      @keyframes flap {
+        0%, 100% { transform: scaleY(1) translateY(0) }
+        50% { transform: scaleY(.76) translateY(-2.5px) }
+      }
+
+      @keyframes boatSail {
+        from { transform: translateX(-510px) }
+        to { transform: translateX(810px) }
+      }
+
+      @keyframes boatBob {
+        0%, 100% { transform: translateY(0) rotate(-1.4deg) }
+        50% { transform: translateY(-2.5px) rotate(1.4deg) }
+      }
+
+      @keyframes sunPulse {
+        0%, 100% { transform: scale(1); opacity: .22 }
+        50% { transform: scale(1.12); opacity: .38 }
+      }
+
+      @keyframes glint {
+        0%, 100% { transform: translateX(-5px); opacity: .72 }
+        50% { transform: translateX(6px); opacity: 1 }
+      }
+
+      .hero .lantern-big {
+        transform-origin: 101px 0;
+        animation: swayBig 5.8s ease-in-out infinite
+      }
+
+      .hero .lantern-small {
+        transform-origin: 237px 0;
+        animation: swaySmall 4.4s ease-in-out -1.4s infinite
+      }
+
+      .hero .lights.right .lantern-big {
+        animation-duration: 6.3s;
+        animation-delay: -2.6s
+      }
+
+      .hero .lights.right .lantern-small {
+        animation-duration: 4.9s;
+        animation-delay: -.7s
+      }
+
+      .hero .cloud-a { animation: cloudA 56s linear -14s infinite }
+      .hero .cloud-b { animation: cloudB 64s linear -45.7s infinite }
+      .hero .cloud-c { animation: cloudC 72s linear -10.5s infinite }
+      .hero .cloud-d { animation: cloudD 50s linear -42.3s infinite }
+
+      .hero .flock-left {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: glideLeft 9.5s ease-in-out infinite
+      }
+
+      .hero .flock-right {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: glideRight 11s ease-in-out -4s infinite
+      }
+
+      .hero .bird-flap {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: flap 2.4s ease-in-out infinite
+      }
+
+      .hero .bird-flap-2 { animation-duration: 2.1s; animation-delay: -.9s }
+      .hero .bird-flap-3 { animation-duration: 2.7s; animation-delay: -1.6s }
+
+      .hero .boat-sail { animation: boatSail 40s linear -15.45s infinite }
+
+      .hero .boat-bob {
+        transform-origin: 601px 535px;
+        animation: boatBob 3.8s ease-in-out infinite
+      }
+
+      .hero .sun-halo {
+        transform-origin: 1184px 331px;
+        animation: sunPulse 6s ease-in-out infinite
+      }
+
+      .hero .water-glint { animation: glint 4.8s ease-in-out infinite }
     }
 
     @media(max-width:365px) {
@@ -3107,26 +3233,31 @@
     <section class="hero" data-view="home">
         <div class="hero-art" aria-hidden="true">
           <svg class="scenery" viewBox="0 0 1440 570" preserveAspectRatio="none">
+            <circle class="sun-halo" fill="#ffbe6a" cx="1184" cy="331" r="118" opacity=".22" />
             <circle fill="#ffbb65" cx="1184" cy="331" r="90" />
             <g color="#ffca7c">
               <g class="sky-left">
-                <use href="#cloud" transform="translate(260 157) scale(.85)" />
+                <g class="cloud-a"><use href="#cloud" transform="translate(260 157) scale(.85)" /></g>
               </g>
               <g class="sky-right">
-                <use href="#cloud" transform="translate(1165 139) scale(-.8 .8)" />
+                <g class="cloud-b"><use href="#cloud" transform="translate(1165 139) scale(-.8 .8)" /></g>
               </g>
-              <use href="#cloud" transform="translate(62 303) scale(.6)" />
-              <use href="#cloud" transform="translate(1369 253) scale(-.74 .74)" />
+              <g class="cloud-c"><use href="#cloud" transform="translate(62 303) scale(.6)" /></g>
+              <g class="cloud-d"><use href="#cloud" transform="translate(1369 253) scale(-.74 .74)" /></g>
             </g>
             <g fill="#a34a37">
               <g class="sky-left">
-                <use href="#bird" transform="translate(298 280) rotate(-8) scale(.9)" />
-                <use href="#bird" transform="translate(356 255) rotate(10) scale(.57)" />
-                <use href="#bird" transform="translate(376 294) rotate(-18) scale(.42)" />
+                <g class="flock-left">
+                  <g class="bird-flap"><use href="#bird" transform="translate(298 280) rotate(-8) scale(.9)" /></g>
+                  <g class="bird-flap bird-flap-2"><use href="#bird" transform="translate(356 255) rotate(10) scale(.57)" /></g>
+                  <g class="bird-flap bird-flap-3"><use href="#bird" transform="translate(376 294) rotate(-18) scale(.42)" /></g>
+                </g>
               </g>
               <g class="sky-right">
-                <use href="#bird" transform="translate(1087 236) rotate(-7) scale(.72)" />
-                <use href="#bird" transform="translate(1051 222) rotate(6) scale(.42)" />
+                <g class="flock-right">
+                  <g class="bird-flap bird-flap-2"><use href="#bird" transform="translate(1087 236) rotate(-7) scale(.72)" /></g>
+                  <g class="bird-flap bird-flap-3"><use href="#bird" transform="translate(1051 222) rotate(6) scale(.42)" /></g>
+                </g>
               </g>
             </g>
             <path fill="#ffdab0"
@@ -3144,7 +3275,7 @@
             <path fill="#e87b60"
               d="M0 345Q109 349 199 420Q231 439 273 442C369 445 407 478 508 495L569 506 836 508Q960 473 1010 475L1095 448Q1207 390 1258 409Q1341 400 1440 330V570H0Z" />
             <path fill="#ffd49c" d="M0 503H1440V570H0Z" />
-            <path
+            <path class="water-glint"
               d="M365 508H546m31 0h52m259 1h183m-652 11h81m-30 6h187m-125 9h48m70-19h139m-69 7h112m-16-9h98m-46 17h119m-392 16h112m-63 11h130m46-16h120m-18 13h94M384 547h110"
               stroke="#fff0d6" stroke-width="4" stroke-linecap="round" />
             <path fill="#cc5e50"
@@ -3163,7 +3294,11 @@
               <use href="#pine" transform="translate(301 499) scale(.29)" />
               <path d="M0 390 152 435 180 456 235 466 250 481 297 487 333 503 387 508 417 520H0Z" />
             </g>
-            <use href="#sailboat" transform="translate(601 535)" fill="#742720" />
+            <g class="boat-sail">
+              <g class="boat-bob">
+                <use href="#sailboat" transform="translate(601 535)" fill="#742720" />
+              </g>
+            </g>
             <g fill="#772c29">
               <use href="#pine" transform="translate(53 422) rotate(13) scale(1.23)" />
               <use href="#pine" transform="translate(136 463) rotate(14) scale(.72)" />
@@ -3176,10 +3311,24 @@
               d="M0 452Q49 420 75 476Q109 459 137 499Q186 482 207 525Q248 496 276 543Q321 520 340 560Q385 540 410 570H0ZM1440 455Q1408 434 1382 474Q1342 453 1308 500Q1269 481 1244 524Q1203 500 1179 541Q1143 519 1110 555Q1082 541 1053 570H1440Z" />
           </svg>
           <svg class="lights left" viewBox="0 0 360 295">
-            <use href="#hanging" />
+            <g class="lantern-big">
+              <path stroke="#752e25" stroke-width="1.8" d="M101 0v92" />
+              <use href="#lantern" transform="translate(101 87) scale(1.05)" />
+            </g>
+            <g class="lantern-small">
+              <path stroke="#752e25" stroke-width="1.8" d="M237 0v43" />
+              <use href="#lantern" transform="translate(237 39) scale(.71)" />
+            </g>
           </svg>
           <svg class="lights right" viewBox="0 0 360 295">
-            <use href="#hanging" />
+            <g class="lantern-big">
+              <path stroke="#752e25" stroke-width="1.8" d="M101 0v92" />
+              <use href="#lantern" transform="translate(101 87) scale(1.05)" />
+            </g>
+            <g class="lantern-small">
+              <path stroke="#752e25" stroke-width="1.8" d="M237 0v43" />
+              <use href="#lantern" transform="translate(237 39) scale(.71)" />
+            </g>
           </svg>
         </div>
         <div class="location"><svg class="icon" aria-hidden="true">
@@ -3737,11 +3886,17 @@
 
     const reviewToggle = $(".review-toggle");
     function renderReviews() {
-      const selected = guestReviews.filter(review => {
+      const valid = guestReviews.filter(review => {
         if (review.rating !== 5 || !review.en?.trim() || !review.author?.trim()) return false;
         const date = new Date(review.date + "T00:00:00Z");
         return Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === review.date && date <= new Date();
-      }).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 4);
+      }).sort((a, b) => b.date.localeCompare(a.date));
+      const firstTA = valid.find(r => r.source === "Tripadvisor");
+      const firstGoogle = valid.find(r => r.source === "Google");
+      const featured = firstTA && firstGoogle
+        ? (firstTA.date >= firstGoogle.date ? [firstTA, firstGoogle] : [firstGoogle, firstTA])
+        : [];
+      const selected = [...featured, ...valid.filter(r => !featured.includes(r))].slice(0, 4);
       const locales = ["en-GB", "el-GR", "zh-CN"];
       const dateFormat = new Intl.DateTimeFormat(locales[language], { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
       const cards = document.createDocumentFragment();
