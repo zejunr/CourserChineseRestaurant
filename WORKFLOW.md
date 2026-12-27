@@ -2,10 +2,10 @@
 
 Quick reference for previewing, editing, and publishing the website.
 
-- **Live site:** https://zejunr.github.io/Courser_website/
-- **Repository:** https://github.com/zejunr/Courser_website
-- **Deploy status (Actions):** https://github.com/zejunr/Courser_website/actions
-- **Pages settings:** https://github.com/zejunr/Courser_website/settings/pages
+- **Live site:** https://zejunr.github.io/courser_chinese_restaurant/
+- **Repository:** https://github.com/zejunr/courser_chinese_restaurant
+- **Deploy status (Actions):** https://github.com/zejunr/courser_chinese_restaurant/actions
+- **Pages settings:** https://github.com/zejunr/courser_chinese_restaurant/settings/pages
 
 ---
 
