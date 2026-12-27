@@ -290,6 +290,169 @@
       chips: "薯條", noodles: "麵食", kids: "兒童餐", special: "特色套餐", sushi: "壽司", desserts: "甜點",
       icecream: "冰淇淋", extras: "配料"
     };
+    // EDIT WINE & DRINKS HERE. Names are listed in English, Greek, and Chinese.
+    const drinkMenu = {
+      "water-soft-drinks": {
+        title: ["Water & Soft Drinks","Νερό & αναψυκτικά","水与汽水"],
+        chineseTitle: "水與汽水",
+        names: [
+          ["Natural Mineral Water","Φυσικό Μεταλλικό Νερό","天然矿泉水"],
+          ["Zagori Small","Ζαγόρι Small","Zagori 矿泉水（小瓶）"],
+          ["Zagori 1L","Ζαγόρι 1L","Zagori 矿泉水（1 升）"],
+          ["Sparkling Mineral Water","Ανθρακούχο Μεταλλικό Νερό","气泡矿泉水"],
+          ["Perrier 330ml / 750ml","Περιέ 330ml / 750ml","巴黎水（330 毫升 / 750 毫升）"],
+          ["Coca-Cola","Coca-Cola","可口可乐"],
+          ["Diet Coca-Cola / Zero","Coca-Cola Στέβια / Zero","健怡可乐 / 零度可乐"],
+          ["Fanta Lemon","Φάντα Λεμόνι","柠檬芬达"],
+          ["Fanta Orange","Φάντα Πορτοκάλι","橙味芬达"],
+          ["Sprite","Sprite","雪碧"],
+          ["Tonic Water","Τόνικ","汤力水"],
+          ["Soda Water","Σόδα","苏打水"],
+          ["Schweppes Ginger Ale","Schweppes Τζίντζερ Έιλ","Schweppes 姜汁汽水"],
+          ["Schweppes Mango","Schweppes Μάγκο","Schweppes 芒果汽水"],
+        ]
+      },
+      "cold-drinks": {
+        title: ["Juices & Cold Drinks","Χυμοί & κρύα ροφήματα","果汁与冷饮"],
+        chineseTitle: "果汁與冷飲",
+        names: [
+          ["Fresh Orange Juice","Φρέσκος Χυμός Πορτοκαλιού","鲜榨橙汁"],
+          ["Watermelon Juice","Χυμός Καρπουζιού","西瓜汁"],
+          ["Orange Juice","Χυμός Πορτοκαλιού","橙汁"],
+          ["Apple Juice","Χυμός Μήλου","苹果汁"],
+          ["Pineapple Juice","Χυμός Ανανά","菠萝汁"],
+          ["Ice Tea","Κρύο Τσάι","冰茶"],
+          ["Ice Coffee","Κρύος Καφέ","冰咖啡"],
+          ["Milkshake","Milkshake","奶昔"],
+          ["Chinese Herbs Tea (Wang Lao Ji)","Τσάι από Κινέζικα Βότανα (Γουάνγκ Λάο Τζι)","王老吉凉茶"],
+          ["Coconut Milk","Γάλα Καρύδας","椰奶"],
+        ]
+      },
+      "hot-drinks": {
+        title: ["Hot Drinks","Ζεστά ροφήματα","热饮"],
+        chineseTitle: "熱飲",
+        names: [
+          ["Nes Café","Νες Καφέ","雀巢速溶咖啡"],
+          ["Filter Coffee","Φίλτρου Καφέ","滴滤咖啡"],
+          ["Irish Coffee","Ιρλανδικός Καφέ","爱尔兰咖啡"],
+          ["Espresso","Εσπρέσο","意式浓缩咖啡"],
+          ["Cappuccino","Καπουτσίνο","卡布奇诺"],
+          ["Latte","Λάτε","拿铁"],
+          ["Jasmine Tea (per pot)","Τσάι Γιασεμί (ανά τσαγιέρα)","茉莉花茶（按壶）"],
+          ["Lipton Tea","Τσάι Λίπτον","立顿茶"],
+        ]
+      },
+      beer: {
+        title: ["Beer & Cider","Μπίρα & μηλίτης","啤酒与苹果酒"],
+        chineseTitle: "啤酒與蘋果酒",
+        names: [
+          ["Mythos","Μύθος","Mythos 啤酒"],
+          ["Alfa","Άλφα","Alfa 啤酒"],
+          ["Amstel","Άμστελ","Amstel 啤酒"],
+          ["Amstel Radler","Άμστελ Ράντλερ","Amstel Radler 啤酒"],
+          ["Amstel Non-Alcoholic","Άμστελ Χωρίς Αλκοόλ","Amstel 无酒精啤酒"],
+          ["Heineken","Χάινεκεν","喜力啤酒"],
+          ["Bud","Μπαντ","百威啤酒"],
+          ["Corona","Κορόνα","科罗娜啤酒"],
+          ["Tsingtao","Τσινγκτάο","青岛啤酒"],
+          ["Kirin","Κίριν","麒麟啤酒"],
+          ["Apple Cider","Μηλίτης","苹果酒"],
+          ["Kopparberg","Κόπαμπεργκ","Kopparberg 苹果酒"],
+        ]
+      },
+      spirits: {
+        title: ["Spirits","Αλκοολούχα ποτά","烈酒"],
+        chineseTitle: "烈酒",
+        names: [
+          ["Whiskey","Ουίσκι","威士忌"],
+          ["Whiskey 12 Years Old","Ουίσκι 12 Ετών","12 年威士忌"],
+          ["Gin","Τζιν","金酒"],
+          ["Vodka","Βότκα","伏特加"],
+          ["Tequila","Τεκίλα","龙舌兰酒"],
+          ["Soju","Σότζου","韩国烧酒"],
+          ["Sake","Σάκε","清酒"],
+          ["Sake Cup","Κύπελλο Σάκε","清酒（杯装）"],
+          ["Metaxa 5*","Μετάξα 5*","Metaxa 五星"],
+          ["Hine Cognac V.S.O.P","Κονιάκ Χάιν V.S.O.P","Hine V.S.O.P 干邑"],
+          ["Ouzo","Ούζο","希腊茴香酒"],
+          ["Martini","Μαρτίνι","马天尼"],
+          ["Tia Maria","Τία Μαρία","Tia Maria 咖啡利口酒"],
+          ["Malibu","Μαλιμπού","Malibu 椰子朗姆酒"],
+          ["Bailey's","Μπέιλις","百利甜酒"],
+          ["Campari","Καμπάρι","金巴利"],
+        ]
+      },
+      cocktails: {
+        title: ["Classic Cocktails","Κλασικά κοκτέιλ","经典鸡尾酒"],
+        chineseTitle: "經典雞尾酒",
+        names: [
+          ["Margarita","Μαργαρίτα","玛格丽特"],
+          ["Mojito","Μοχίτο","莫吉托"],
+          ["Negroni","Νεγρόνι","尼格罗尼"],
+          ["Old Fashioned","Όλντ Φάσιον","古典鸡尾酒"],
+          ["Gin Tonic","Τζιν Τόνικ","金汤力"],
+          ["Free Cuba","Φρι Κούβα","自由古巴"],
+          ["Piña Colada","Πίνα Κολάδα","椰林飘香"],
+          ["Aperol Spritz","Απερόλ Σπριτς","阿佩罗开胃酒"],
+        ]
+      },
+      "white-wine": {
+        title: ["White Wine","Λευκό κρασί","白葡萄酒"],
+        chineseTitle: "白葡萄酒",
+        names: [
+          ["Boutari Moschofilero","Μπουτάρη Μοσχοφίλερο","Boutari Moschofilero 白葡萄酒"],
+          ["Solomos Verde Dry Wine","Σόλομος Βέρδε Ξηρό Κρασί","Solomos Verde 干白葡萄酒"],
+          ["Ampelovardi Callinico Verde","Αμπελοβάρδη Καλλίνικο Βέρδε","Ampelovardi Callinico Verde 白葡萄酒"],
+          ["Ampelovardi Callinico Imiglykos","Αμπελοβάρδη Καλλίνικο Ημίγλυκος","Ampelovardi Callinico 半甜白葡萄酒"],
+          ["Prosecco Brilla","Προσέκο Μπρίλλα","Brilla 普罗塞克起泡酒"],
+          ["Hadjimichalis Chardonnay","Χατζημιχάλης Σαρντονέ","Hadjimichalis 霞多丽"],
+          ["Santorini Assyrtiko","Σαντορίνη Ασύρτικο","圣托里尼阿西尔提可"],
+        ]
+      },
+      "rose-wine": {
+        title: ["Rosé Wine","Ροζέ κρασί","桃红葡萄酒"],
+        chineseTitle: "桃紅葡萄酒",
+        names: [
+          ["Enetikon Rosé","Ενετικόν Ροζέ","Enetikon 桃红葡萄酒"],
+          ["Spirakoulos Meliasto","Σπυράκουλος Μελιάστο","Spirakoulos Meliasto 桃红葡萄酒"],
+          ["Boutari Rosé","Μπουτάρη Ροζέ","Boutari 桃红葡萄酒"],
+          ["Mateus","Ματέους","Mateus 桃红葡萄酒"],
+          ["Prosecco Rosé","Προσέκο Ροζέ","桃红普罗塞克起泡酒"],
+          ["Solomos Rosé","Σόλομος Ροζέ","Solomos 桃红葡萄酒"],
+        ]
+      },
+      "red-wine": {
+        title: ["Red Wine","Κόκκινο κρασί","红葡萄酒"],
+        chineseTitle: "紅葡萄酒",
+        names: [
+          ["Boutari Agioritiko","Μπουτάρη Αγιωρίτικο","Boutari Agioritiko 红葡萄酒"],
+          ["Hadjimichalis Red","Χατζημιχάλης Κόκκινο","Hadjimichalis 红葡萄酒"],
+          ["Ampelovardi Dry Callinico","Αμπελοβάρδη Ξηρό Καλλίνικο","Ampelovardi Callinico 干红葡萄酒"],
+          ["Calliniceo Imiglykos","Καλλίνικος Ημίγλυκος","Calliniceo 半甜红葡萄酒"],
+          ["Solomos Ananti Red","Σόλομος Ανάντι Κόκκινο","Solomos Ananti 红葡萄酒"],
+          ["Ktima Alfa","Κτήμα Άλφα","Ktima Alfa 红葡萄酒"],
+        ]
+      },
+      "house-wine": {
+        title: ["House Wine & Chinese Drinks","Κρασί του σπιτιού & κινέζικα ποτά","店选葡萄酒与中国酒"],
+        chineseTitle: "店選葡萄酒與中國酒",
+        names: [
+          ["House Wine Red","Κρασί Σπίτι Κόκκινο","店选红葡萄酒"],
+          ["House Wine White","Κρασί Σπίτι Λευκό","店选白葡萄酒"],
+          ["House Wine Rosé","Κρασί Σπίτι Ροζέ","店选桃红葡萄酒"],
+          ["Wine by the Glass","Κρασί σε Ποτήρι","杯装葡萄酒"],
+          ["Chinese Rice Wine (Hua Tiao 3Y)","Κινέζικο Ρυζοκρασί Χουά Τιάο (3 Ετών)","三年花雕酒"],
+          ["Chinese White Spirit (Gao Liang)","Κινέζικο Λευκό Οινοπνεύμα Γκάο Λιάνγκ","高粱白酒"],
+        ]
+      },
+    };
+    const drinkGroups = {
+      all: groups.all,
+      ...Object.fromEntries(Object.entries(drinkMenu).map(([key, group]) => [key, group.title]))
+    };
+    const drinks = Object.entries(drinkMenu).flatMap(([group, { names }]) =>
+      names.map(name => ({ group, name, code: "", tags: [] }))
+    );
     const groupNotes = {
       satay: ["Served on a sizzling plate with vegetables and rich satay sauce.",
         "Σερβίρονται σε καυτή πλάκα με λαχανικά και πλούσια σάλτσα σατέ.",
@@ -802,6 +965,41 @@
     .takeaway-banner strong {
       color: var(--ink);
       font-weight: 700
+    }
+
+    .menu-modes {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      width: fit-content;
+      max-width: 100%;
+      margin: 0 auto 18px;
+      padding: 4px;
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      background: var(--paper)
+    }
+
+    .menu-modes a {
+      display: grid;
+      place-items: center;
+      min-height: 44px;
+      padding: 6px 17px;
+      border-radius: 24px;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none
+    }
+
+    .menu-modes a:hover {
+      background: var(--cream)
+    }
+
+    .menu-modes a[aria-current="page"] {
+      background: var(--red);
+      color: #fff
     }
 
     .ornament {
@@ -3373,6 +3571,10 @@
                   data-zh="欢迎堂食，也可点餐打包自取。">Dine
                   in with us or order for collection.</span></span>
             </p>
+            <div class="menu-modes" role="group" aria-label="Food and drinks">
+              <a href="#menu" aria-current="page" data-el="Φαγητό" data-zh="菜品">Food</a>
+              <a href="#menu-drinks" data-el="Κρασιά &amp; ποτά" data-zh="酒水饮品">Wine &amp; Drinks</a>
+            </div>
             <div class="scrollbar">
               <button class="prev arrow" aria-label="Previous categories" hidden><svg class="icon">
                   <use href="#chevron" />
@@ -3400,10 +3602,11 @@
                 </svg>
               </label>
             </div>
-            <p class="notice"
-              data-el="Για αλλεργίες και διατροφικές ανάγκες, ρωτήστε μας πριν παραγγείλετε. Πείτε μας πόσο καυτερό θέλετε το πιάτο σας."
-              data-zh="如有食物过敏或特殊饮食需求，请在点餐前告知我们；您也可以按个人口味调整辣度。">Please ask us about allergies and dietary needs before
-              ordering. Let us know how spicy you like your food.</p>
+            <p class="notice"><span
+              data-el="Για αλλεργίες και διατροφικές ανάγκες, ρωτήστε μας πριν παραγγείλετε."
+              data-zh="如有食物过敏或特殊饮食需求，请在点餐前告知我们。">Please ask us about allergies and dietary needs before ordering.</span>
+              <span class="menu-spice-note" data-el="Πείτε μας πόσο καυτερό θέλετε το πιάτο σας."
+                data-zh="您也可以按个人口味调整辣度。">Let us know how spicy you like your food.</span></p>
             <div class="results">
               <p role="status" id="count"></p>
               <button class="reset" hidden data-el="Καθαρισμός φίλτρων" data-zh="清除筛选">Clear filters</button>
@@ -3597,7 +3800,7 @@
     const rail = $(".scrollbar"), searchShortcut = $(".quick-search");
     const picker = $("#category");
     const previewSize = 4, expandedGroups = new Set();
-    let language = 0, category = "all";
+    let language = 0, category = "all", showDrinks = false;
     const preferences = new Set();
     const tr = pair => pair[language] || pair[0];
     const normalize = text => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/ς/g, "σ").replace(/[-’‘'“”«»#]/g, "").replace(/&/g, "and").trim();
@@ -3618,15 +3821,18 @@
     });
     let visibleSections = [], currentSection = "";
     function render() {
+      const activeGroups = showDrinks ? drinkGroups : groups;
+      const activeItems = showDrinks ? drinks : dishes;
       const words = normalize(query.value).split(/\s+/).filter(Boolean);
-      const matches = dishes.filter(dish => {
+      const matches = activeItems.filter(dish => {
         if (category !== "all" && dish.group !== category) return false;
         for (const key of preferences) {
           if (!dish.tags.includes(key) && !(key === "v" && dish.tags.includes("vg"))) return false;
         }
-        const text = normalize([...dish.name, ...(dish.description || []), ...groups[dish.group], chineseTitles[dish.group],
+        const text = normalize([...dish.name, ...(dish.description || []), ...activeGroups[dish.group],
+        drinkMenu[dish.group]?.chineseTitle || chineseTitles[dish.group],
         dish.keywords, dish.group === "starters" ? "appetizers" : "", ...dish.tags.flatMap(tag => diets[tag])].join(" "));
-        return words.every(w => /^\d+$/.test(w) ? dish.code === w : text.includes(w));
+        return words.every(w => !showDrinks && /^\d+$/.test(w) ? dish.code === w : text.includes(w));
       });
       $$(".chip").forEach(button => button.setAttribute("aria-pressed", preferences.has(button.dataset.diet)));
       picker.value = category;
@@ -3634,11 +3840,11 @@
       $(".results").hidden = !filtered;
       $(".reset").hidden = !filtered;
       const n = matches.length;
-      $("#count").textContent = n === 0 ? tr(["No matching dishes. Try clearing filters.", "Δεν βρέθηκαν πιάτα. Καθαρίστε τα φίλτρα.", "未找到匹配的菜品，请尝试清除筛选条件。"]) :
-        n + " " + (n === 1 ? tr(["item", "επιλογή", "道菜品"]) : tr(["items", "επιλογές", "道菜品"]));
+      $("#count").textContent = n === 0 ? tr(["No matches. Try clearing filters.", "Δεν βρέθηκαν αποτελέσματα. Καθαρίστε τα φίλτρα.", "未找到匹配结果，请尝试清除筛选条件。"]) :
+        n + " " + (n === 1 ? tr(["item", "επιλογή", "项"]) : tr(["items", "επιλογές", "项"]));
       const results = document.createDocumentFragment();
       entryObserver.disconnect();
-      for (const [key, title] of Object.entries(groups)) {
+      for (const [key, title] of Object.entries(activeGroups)) {
         const items = matches.filter(item => item.group === key);
         if (!items.length) continue;
         const section = element("section", null, "dish-group"), grid = element("div", null, "dish-list");
@@ -3648,11 +3854,11 @@
         grid.id = "dishes-" + key;
         const headingRow = element("div", null, "group-heading");
         const names = element("div"), headingText = element("h3", tr(title));
-        const chinese = element("span", language === 2 ? title[0] : chineseTitles[key], "chinese");
+        const chinese = element("span", language === 2 ? title[0] : drinkMenu[key]?.chineseTitle || chineseTitles[key], "chinese");
         headingText.id = "title-" + key;
         chinese.lang = language === 2 ? "en" : "zh-Hant";
         names.append(headingText, chinese);
-        headingRow.innerHTML = '<svg class="menu-art" viewBox="0 0 220 146" aria-hidden="true"><use href="#menu-sun"/><use href="#art-' + key + '"/></svg>';
+        if (!showDrinks) headingRow.innerHTML = '<svg class="menu-art" viewBox="0 0 220 146" aria-hidden="true"><use href="#menu-sun"/><use href="#art-' + key + '"/></svg>';
         headingRow.append(names);
         const list = element("div", null, "group-list");
         if (groupNotes[key]) list.append(element("p", tr(groupNotes[key]), "group-note"));
@@ -3771,12 +3977,29 @@
       query.focus({ preventScroll: true });
       filters.scrollIntoView({ behavior: motion() });
     };
-    for (const key of Object.keys(groups)) {
-      const button = element("button");
-      button.dataset.group = key;
-      button.onclick = () => jumpToGroup(key);
-      tabs.append(button);
-      picker.add(new Option("", key));
+    function renderMenuControls() {
+      const activeGroups = showDrinks ? drinkGroups : groups;
+      tabs.replaceChildren();
+      picker.replaceChildren();
+      for (const [key, title] of Object.entries(activeGroups)) {
+        const button = element("button", tr(title));
+        button.dataset.group = key;
+        button.onclick = () => jumpToGroup(key);
+        tabs.append(button);
+        const label = key === "all" ? tr(["All categories", "Όλες οι κατηγορίες", "全部分类"]) : tr(title);
+        picker.add(new Option(label, key));
+      }
+      $(".menu-modes").setAttribute("aria-label", tr(["Food and drinks", "Φαγητό και ποτά", "菜品与酒水"]));
+      $$(".menu-modes a").forEach(link => {
+        if (link.hash === (showDrinks ? "#menu-drinks" : "#menu")) link.setAttribute("aria-current", "page");
+        else link.removeAttribute("aria-current");
+      });
+      $(".takeaway-banner").hidden = showDrinks;
+      $(".menu-spice-note").hidden = showDrinks;
+      $$(".chip").forEach(button => button.hidden = showDrinks);
+      query.placeholder = showDrinks ? tr(["Search drinks", "Αναζήτηση ποτών", "搜索饮品"]) :
+        tr(["Search dishes or ingredients", "Αναζήτηση πιάτου ή υλικού", "搜索菜名或食材"]);
+      query.setAttribute("aria-label", query.placeholder);
     }
     for (const key of Object.keys(diets)) {
       if (!dishes.some(d => d.tags.includes(key) || (key === "v" && d.tags.includes("vg")))) continue;
@@ -3962,6 +4185,18 @@
       homeSections.forEach(s => s.hidden = isMenu);
       menuSection.hidden = !isMenu;
       if (isMenu) {
+        if (targetHash !== "#visit") {
+          const drinksRequested = targetHash === "#menu-drinks" || Object.hasOwn(drinkMenu, targetHash.slice(6));
+          if (drinksRequested !== showDrinks) {
+            showDrinks = drinksRequested;
+            category = "all";
+            preferences.clear();
+            query.value = "";
+            renderMenuControls();
+            tabs.scrollLeft = 0;
+            render();
+          }
+        }
         arrows();
         const target = targetHash && (targetHash === "#visit" || targetHash.startsWith("#menu-")) ? $(targetHash) : null;
         if (target) target.scrollIntoView({ behavior: changed || instant ? "instant" : motion() });
@@ -4051,14 +4286,9 @@
       searchShortcut.setAttribute("aria-label", tr(["Search menu", "Αναζήτηση στο μενού", "搜索菜单"]));
       $(".quick-actions").setAttribute("aria-label", tr(["Quick actions", "Γρήγορες ενέργειες", "快捷操作"]));
       picker.setAttribute("aria-label", tr(["Filter by category", "Φιλτράρισμα ανά κατηγορία", "按分类筛选"]));
-      for (const option of picker.options) {
-        option.textContent = option.value === "all" ? tr(["All categories", "Όλες οι κατηγορίες", "全部分类"]) : tr(groups[option.value]);
-      }
       $("#nav").setAttribute("aria-label", tr(["Main", "Κύρια πλοήγηση", "主导航"]));
       menuButton.setAttribute("aria-label", tr(["Navigation", "Πλοήγηση", "导航菜单"]));
-      query.placeholder = tr(["Search dishes or ingredients", "Αναζήτηση πιάτου ή υλικού", "搜索菜名或食材"]);
-      query.setAttribute("aria-label", query.placeholder);
-      $$(".tabs button").forEach(button => button.textContent = tr(groups[button.dataset.group]));
+      renderMenuControls();
       $$(".chip").forEach(button => button.querySelector("span").textContent = tr(diets[button.dataset.diet]));
       render();
     }
